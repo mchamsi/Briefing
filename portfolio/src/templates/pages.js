@@ -16,7 +16,7 @@ export function home({ content, images }) {
     main: [
       hero(h.hero),
       about(h.about, images),
-      projectsTeaser(h.projects, images),
+      projectsTeaser(h.projects, images, content.projects),
       pricing(content.pricing),
       process(h.process),
       testimonials(h.testimonials, content.pricing.cta, images),

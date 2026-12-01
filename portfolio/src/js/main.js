@@ -45,6 +45,10 @@ async function main() {
     const { initTimeline } = await import('./timeline.js');
     initTimeline(lenis, reduceMotion);
   }
+  if (document.querySelector('[data-deck]')) {
+    const { initDeck } = await import('./deck.js');
+    initDeck(reduceMotion);
+  }
   if (document.querySelector('[data-contact-form]')) {
     const { initContactForm } = await import('./contact-form.js');
     initContactForm();

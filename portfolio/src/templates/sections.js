@@ -48,7 +48,11 @@ export function about(a, images) {
 }
 
 /* ------------------------------------------------------- Projects teaser */
-export function projectsTeaser(p, images) {
+/** Latest projects: an interactive, shuffling deck of the project cards. */
+export function projectsTeaser(p, images, allProjects) {
+  // Start with Effia on top of the deck, as in the Figma design.
+  const front = Math.max(0, allProjects.findIndex((x) => x.slug === 'effia'));
+  const projects = [...allProjects.slice(front + 1), ...allProjects.slice(0, front + 1)];
   return `<section id="projects" class="projects-teaser" aria-labelledby="projects-title">
   <div class="projects-teaser__head" data-reveal-group>
     ${label(p.label, 'label--light')}
@@ -60,9 +64,20 @@ export function projectsTeaser(p, images) {
       <a href="${esc(p.cta.href)}" class="btn btn--ghost-light" data-reveal>${esc(p.cta.label)}</a>
     </div>
   </div>
-  <a href="${esc(p.cta.href)}" class="fan" data-reveal aria-label="${esc(p.cta.label)}">
-    ${pic(images, p.image, { alt: p.alt, sizes: '(min-width: 1728px) 1214px, 80vw', cls: 'fan__pic', imgCls: 'fan__img' })}
-  </a>
+  <div class="deck" data-deck data-reveal>
+    <ul class="deck__cards" aria-label="Projects">
+      ${map(projects, (pr, i) => `<li class="deck__item" style="--pos:${i}" data-deck-item>
+        <a href="/work/${esc(pr.slug)}/" class="deck__card" tabindex="${i === projects.length - 1 ? 0 : -1}">
+          ${pic(images, pr.card, { alt: '', sizes: '(min-width: 1024px) 300px, 46vw', imgCls: 'deck__img' })}
+          <span class="sr-only">${esc(pr.name)} — ${esc(pr.summary)}</span>
+        </a>
+      </li>`)}
+    </ul>
+    <button type="button" class="deck__shuffle" data-deck-shuffle>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+      Shuffle
+    </button>
+  </div>
 </section>`;
 }
 
