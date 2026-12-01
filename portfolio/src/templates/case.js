@@ -55,7 +55,7 @@ const blocks = {
     const img = images[b.image];
     // Small images are shown at their natural (1x) size so they are never upscaled.
     const style = img ? ` style="--w:${Math.round(img.width / 2)}px"` : '';
-    return `<figure class="${cx('cs-figure', `cs-figure--${b.size || 'natural'}`)}"${style} data-reveal>
+    return `<figure class="${cx('cs-figure', `cs-figure--${b.size || 'natural'}`, b.tile && 'cs-figure--tile')}"${style}${b.tile ? '' : ' data-reveal'}>
     ${pic(images, b.image, { alt: b.alt || '', sizes: sizesFor(1), imgCls: 'cs-figure__img' })}
     ${b.caption ? `<figcaption class="cs-figure__caption">${esc(b.caption)}</figcaption>` : ''}
   </figure>`;
@@ -72,8 +72,9 @@ const blocks = {
   </div>`,
 
   quote: (b) => `<figure class="cs-quote" data-reveal>
+    ${b.label ? `<p class="cs-quote__label">${esc(b.label)}</p>` : ''}
     <blockquote><p>${rich(b.text)}</p></blockquote>
-    ${b.author ? `<figcaption><strong>${esc(b.author)}</strong>${b.role ? ` — ${esc(b.role)}` : ''}</figcaption>` : ''}
+    ${b.author ? `<figcaption class="cs-quote__author"><strong>${esc(b.author)}</strong>${b.role ? `<span>${esc(b.role)}</span>` : ''}</figcaption>` : ''}
   </figure>`,
 
   stats: (b) => `<ul class="cs-stats" data-reveal-group>
@@ -89,9 +90,25 @@ function paragraphs(text) {
     .join('');
 }
 
+/**
+ * Drop image blocks whose file hasn't been generated yet (e.g. a Figma render
+ * still pending) so a missing visual never breaks the build.
+ */
+function available(blocksList, images, slug) {
+  const has = (name) => {
+    if (images[name]) return true;
+    console.warn(`[case-study] ${slug}: image "${name}" not found in assets — block skipped`);
+    return false;
+  };
+  return blocksList
+    .map((b) => (b.type === 'gallery' ? { ...b, items: b.items.filter((it) => has(it.image)) } : b))
+    .filter((b) => (b.type === 'image' ? has(b.image) : b.type === 'gallery' ? b.items.length > 0 : true))
+    .map((b) => (b.type === 'intro' && b.image && !images[b.image] ? { ...b, image: undefined } : b));
+}
+
 export function caseStudy(project, next, images) {
-  const cs = project.caseStudy;
-  return `<article class="case" aria-label="${esc(project.name)} case study">
+  const cs = { ...project.caseStudy, blocks: available(project.caseStudy.blocks, images, project.slug) };
+  return `<article class="case" style="--accent:${esc(cs.accent || '#DAF66E')}" aria-label="${esc(project.name)} case study">
   <nav class="case__crumbs" aria-label="Breadcrumb">
     <a href="/work/" class="case__back"><span aria-hidden="true">←</span> Work</a><span aria-hidden="true"> / </span><span aria-current="page">${esc(project.name)}</span>
   </nav>

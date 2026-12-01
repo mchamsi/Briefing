@@ -1,0 +1,4 @@
+# Old/alternate URLs -> canonical pages
+/php        /work/gobi/   301
+/work/php   /work/gobi/   301
+/about      /#about       301

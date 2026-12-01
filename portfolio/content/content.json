@@ -11,25 +11,58 @@
   },
   "contact": {
     "email": "brahammayssa44@gmail.com",
-    "phone": { "label": "00216 51735622", "href": "tel:+21651735622" },
-    "whatsapp": { "label": "00216 56581411", "href": "https://wa.me/21656581411" },
+    "phone": {
+      "label": "00216 51735622",
+      "href": "tel:+21651735622"
+    },
+    "whatsapp": {
+      "label": "00216 56581411",
+      "href": "https://wa.me/21656581411"
+    },
     "location": "Chott Mariem, Sousse, Tunisia",
-    "linkedin": { "label": "Mayssa Braham", "href": "https://www.linkedin.com/in/your-profile/" },
-    "cv": { "label": "Download CV (PDF)", "href": "/assets/cv/mayssa-braham-cv.pdf" },
+    "linkedin": {
+      "label": "Mayssa Braham",
+      "href": "https://www.linkedin.com/in/your-profile/"
+    },
+    "cv": {
+      "label": "Download CV (PDF)",
+      "href": "/files/mayssa-braham-cv.pdf"
+    },
     "bookingUrl": "mailto:brahammayssa44@gmail.com?subject=Discovery%20call%20request",
     "formspreeId": ""
   },
   "nav": [
-    { "id": "about", "label": "About", "href": "/#about" },
-    { "id": "work", "label": "Work", "href": "/work/" },
-    { "id": "pricing", "label": "Pricing", "href": "/pricing/" },
-    { "id": "contact", "label": "Contact", "href": "/contact/" }
+    {
+      "id": "about",
+      "label": "About",
+      "href": "/#about"
+    },
+    {
+      "id": "work",
+      "label": "Work",
+      "href": "/work/"
+    },
+    {
+      "id": "pricing",
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "href": "/contact/"
+    }
   ],
   "home": {
     "hero": {
       "name": "Mayssa Braham",
       "subtitle": "Portfolio",
-      "tags": ["Branding", "Web & SaaS Design", "Visual Art", "Mobile App Design"],
+      "tags": [
+        "Branding",
+        "Web & SaaS Design",
+        "Visual Art",
+        "Mobile App Design"
+      ],
       "intro": "I design thoughtful digital experiences for **products, systems**, and **the people who use them**.\nWith 5 years of experience across B2B and B2C environments,\nI work at the intersection of product design, visual storytelling, and creative technology."
     },
     "about": {
@@ -45,14 +78,20 @@
       ],
       "skillsLabel": "Skills",
       "skills": "Proficient in: Figma (Auto Layout & Components), Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Blender, 3ds Max, TouchDesigner, Jitter, User Research, Journey Mapping, User Flows, Usability Testing, Information Architecture, Responsive Web & Mobile UI, WCAG Accessibility, Interactive Prototyping, Agile Frameworks, Jira (Backlog Sync & UX Tickets), Cross-Functional alignment, and creative problem solving.",
-      "photo": { "image": "portrait", "alt": "Black and white portrait of Mayssa Braham smiling" },
+      "photo": {
+        "image": "portrait",
+        "alt": "Black and white portrait of Mayssa Braham smiling"
+      },
       "quote": "Design isn’t just how it looks — it’s how the value comes through"
     },
     "projects": {
       "label": "Latest projects",
       "highlight": "Selection",
       "title": "of projects",
-      "cta": { "label": "See all projects", "href": "/work/" },
+      "cta": {
+        "label": "See all projects",
+        "href": "/work/"
+      },
       "image": "project-fan",
       "alt": "A fanned stack of project covers: Effia, Effia Match, GoMyCity, Cube, Storycodes, Match’in, Gobi, Forever Connected and Cogenis"
     },
@@ -61,14 +100,46 @@
       "title": "Simple\nto understand. Easy\nto navigate.",
       "quote": "The best processes are the simplest.",
       "steps": [
-        { "label": "Framing", "title": "First, let’s talk.", "text": "A discovery call to get to know you, your project, and what you’re looking for. From there, I’ll send over the quote and a creative brief so we can start on the same page." },
-        { "label": "Kickoff", "title": "Let’s get things moving.", "text": "Once the deposit is settled, we’ll have a kickoff call to go through the brief together, answer any questions, and make sure we’re on the same page before we start creating." },
-        { "label": "Creative Direction", "title": "Let’s find the right direction.", "text": "I’ll share two moodboards via Loom to explore different visual directions. You choose the one that feels right, and we refine it together if needed." },
-        { "label": "Design", "title": "Now, let’s bring it to life.", "text": "I’ll create a creative board to bring the visual direction into context: mood, colors, typography, applications, and the overall feel." },
-        { "label": "Validation", "title": "Let’s get everything aligned.", "text": "I’ll present the creative board and gather your feedback. We’ll refine it together until the direction feels right and fully aligned." },
-        { "label": "Creation", "title": "Let’s build it out.", "text": "I’ll create your brandboard, brandbook, or website mockups, depending on what your project needs." },
-        { "label": "Iterations & Feedback", "title": "Let’s refine it together.", "text": "I’ll present the work, you share your feedback, and we’ll fine-tune it together until everything feels right." },
-        { "label": "Delivery", "title": "Everything you need.", "text": "All assets exported, a complete brand identity folder or the source files, along with a simple guide to help you take it from there." }
+        {
+          "label": "Framing",
+          "title": "First, let’s talk.",
+          "text": "A discovery call to get to know you, your project, and what you’re looking for. From there, I’ll send over the quote and a creative brief so we can start on the same page."
+        },
+        {
+          "label": "Kickoff",
+          "title": "Let’s get things moving.",
+          "text": "Once the deposit is settled, we’ll have a kickoff call to go through the brief together, answer any questions, and make sure we’re on the same page before we start creating."
+        },
+        {
+          "label": "Creative Direction",
+          "title": "Let’s find the right direction.",
+          "text": "I’ll share two moodboards via Loom to explore different visual directions. You choose the one that feels right, and we refine it together if needed."
+        },
+        {
+          "label": "Design",
+          "title": "Now, let’s bring it to life.",
+          "text": "I’ll create a creative board to bring the visual direction into context: mood, colors, typography, applications, and the overall feel."
+        },
+        {
+          "label": "Validation",
+          "title": "Let’s get everything aligned.",
+          "text": "I’ll present the creative board and gather your feedback. We’ll refine it together until the direction feels right and fully aligned."
+        },
+        {
+          "label": "Creation",
+          "title": "Let’s build it out.",
+          "text": "I’ll create your brandboard, brandbook, or website mockups, depending on what your project needs."
+        },
+        {
+          "label": "Iterations & Feedback",
+          "title": "Let’s refine it together.",
+          "text": "I’ll present the work, you share your feedback, and we’ll fine-tune it together until everything feels right."
+        },
+        {
+          "label": "Delivery",
+          "title": "Everything you need.",
+          "text": "All assets exported, a complete brand identity folder or the source files, along with a simple guide to help you take it from there."
+        }
       ]
     },
     "testimonials": {
@@ -76,8 +147,18 @@
       "count": "+10 clients",
       "highlight": "Accompanied",
       "items": [
-        { "quote": "Mayssa is a highly empathetic and impactful product thinker. She always pushes for what’s best for the user, and her designs are highly effective.", "name": "Lotfi Ammar", "role": "Project Manager", "avatar": "avatar-lotfi" },
-        { "quote": "I highly recommend Mayssa for UX/UI design. She consistently demonstrates a strong ability to create intuitive, visually appealing, user-centered designs. She’s not only a talented designer, but also a great collaborator, always eager to contribute to the team’s success.", "name": "Firas Bguiga", "role": "DevOps", "avatar": "avatar-firas" }
+        {
+          "quote": "Mayssa is a highly empathetic and impactful product thinker. She always pushes for what’s best for the user, and her designs are highly effective.",
+          "name": "Lotfi Ammar",
+          "role": "Project Manager",
+          "avatar": "avatar-lotfi"
+        },
+        {
+          "quote": "I highly recommend Mayssa for UX/UI design. She consistently demonstrates a strong ability to create intuitive, visually appealing, user-centered designs. She’s not only a talented designer, but also a great collaborator, always eager to contribute to the team’s success.",
+          "name": "Firas Bguiga",
+          "role": "DevOps",
+          "avatar": "avatar-firas"
+        }
       ]
     }
   },
@@ -89,25 +170,57 @@
     "idealLabel": "Ideal for",
     "packs": [
       {
-        "badge": "Origin Pack", "color": "lime", "title": "The essentials\nto get started", "subtitle": "Mini Brand Identity",
-        "includes": ["✅ Brand board", "✅ Logo + variations", "✅ Color palette + usage guidelines", "✅ Typography + usage guidelines", "✅ 3 communication materials of your choice"],
+        "badge": "Origin Pack",
+        "color": "lime",
+        "title": "The essentials\nto get started",
+        "subtitle": "Mini Brand Identity",
+        "includes": [
+          "✅ Brand board",
+          "✅ Logo + variations",
+          "✅ Color palette + usage guidelines",
+          "✅ Typography + usage guidelines",
+          "✅ 3 communication materials of your choice"
+        ],
         "ideal": "You’re ready to get started and want a solid, professional foundation without going further for now.",
         "price": "Starting at €1,400"
       },
       {
-        "badge": "Flow Pack", "color": "violet", "featured": true, "title": "A complete brand\ndesigned to stand\nout and last", "subtitle": "Mini Brand Identity + Website",
-        "includes": ["✅ Everything in the ORIGIN Pack", "🤩 Custom-designed website or landing page", "🤩 Website built and integrated in Framer", "🤩 Optimized UX + responsive design", "🤩 Animations + micro-interactions"],
+        "badge": "Flow Pack",
+        "color": "violet",
+        "featured": true,
+        "title": "A complete brand\ndesigned to stand\nout and last",
+        "subtitle": "Mini Brand Identity + Website",
+        "includes": [
+          "✅ Everything in the ORIGIN Pack",
+          "🤩 Custom-designed website or landing page",
+          "🤩 Website built and integrated in Framer",
+          "🤩 Optimized UX + responsive design",
+          "🤩 Animations + micro-interactions"
+        ],
         "ideal": "You want to get everything sorted in one go — your brand identity and website, thoughtfully designed to work together.",
         "price": "Starting at €4,000"
       },
       {
-        "badge": "Spiral Pack", "color": "pink", "title": "A complete\nvisual system", "subtitle": "Complete Brand Identity",
-        "includes": ["✅ Everything in the ORIGIN Pack", "🤩 Custom-designed website or landing page", "✅ Color palette + usage guidelines", "✅ Typography + usage guidelines", "✅ 3 communication materials of your choice"],
+        "badge": "Spiral Pack",
+        "color": "pink",
+        "title": "A complete\nvisual system",
+        "subtitle": "Complete Brand Identity",
+        "includes": [
+          "✅ Everything in the ORIGIN Pack",
+          "🤩 Custom-designed website or landing page",
+          "✅ Color palette + usage guidelines",
+          "✅ Typography + usage guidelines",
+          "✅ 3 communication materials of your choice"
+        ],
         "ideal": "You’re ready to get started and want a solid, professional foundation without going further for now.",
         "price": "Starting at €2,800"
       }
     ],
-    "cta": { "label": "Let’s talk about your project", "href": "/contact/", "note": "Free call · 30 min · Google Meet" }
+    "cta": {
+      "label": "Let’s talk about your project",
+      "href": "/contact/",
+      "note": "Free call · 30 min · Google Meet"
+    }
   },
   "contactPage": {
     "titleTop": "Let's talk",
@@ -115,10 +228,26 @@
     "intro": "Have a question, a project that's still taking shape, or an idea for collaboration? Drop me a few lines and I'll get back to you within 48 hours.",
     "bookLabel": "Book a discovery call",
     "fields": {
-      "name": { "label": "Full name", "placeholder": "Full name" },
-      "email": { "label": "Email", "placeholder": "your@email.com" },
-      "project": { "label": "Your project", "options": ["Visual Identity", "Visual Identity + website", "Website"] },
-      "message": { "label": "Message", "placeholder": "Tell me about your project, your brand, your timeline..." }
+      "name": {
+        "label": "Full name",
+        "placeholder": "Full name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "your@email.com"
+      },
+      "project": {
+        "label": "Your project",
+        "options": [
+          "Visual Identity",
+          "Visual Identity + website",
+          "Website"
+        ]
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Tell me about your project, your brand, your timeline..."
+      }
     },
     "submitLabel": "Send",
     "sendingLabel": "Sending…",
@@ -137,17 +266,2218 @@
   "notFound": {
     "title": "Page not found",
     "text": "The page you’re looking for doesn’t exist or has moved.",
-    "cta": { "label": "Back to home", "href": "/" }
+    "cta": {
+      "label": "Back to home",
+      "href": "/"
+    }
   },
   "projects": [
-    { "slug": "effia-match", "name": "Effia Match", "card": "card-effia-match", "summary": "Carpooling app for EFFIA" },
-    { "slug": "effia", "name": "Effia", "card": "card-effia", "summary": "Predictive Parking Management System" },
-    { "slug": "gomycity", "name": "GoMyCity", "card": "card-gomycity", "summary": "Urban mobility app" },
-    { "slug": "cube", "name": "Cube", "card": "card-cube", "summary": "All-in-one SaaS for accounting firms" },
-    { "slug": "storycodes", "name": "Storycodes.io", "card": "card-storycodes", "summary": "Storycodes platform" },
-    { "slug": "matchin", "name": "Match’in", "card": "card-matchin", "summary": "Sports matchmaking app" },
-    { "slug": "gobi", "name": "Gobi", "card": "card-gobi", "summary": "PHP project" },
-    { "slug": "forever-connected", "name": "Forever Connected", "card": "card-forever-connected", "summary": "Memorial QR plaques" },
-    { "slug": "cogenis", "name": "Cogenis Consulting", "card": "card-cogenis", "summary": "Consulting firm website" }
+    {
+      "slug": "effia-match",
+      "name": "Effia Match",
+      "card": "card-effia-match",
+      "summary": "Carpooling app for EFFIA",
+      "caseStudy": {
+        "accent": "#38BF58",
+        "seoTitle": "Effia Match case study",
+        "description": "Carpooling app for EFFIA",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Effia Match",
+            "subtitle": "Problem Statement",
+            "text": "Effia Match is an innovative solution redefining urban mobility by focusing on connecting people. It facilitates transportation, enables parking subscription sharing, and creates opportunities for collaboration and service sharing. This approach simplifies parking management, strengthens community connections, and promotes more efficient and sustainable mobility.\n\nFor drivers: commuting alone by car along the same route every day while paying for a parking subscription.\n\nThe product was designed around a user-centered approach, focusing on understanding users’ needs, behaviors, and mobility habits to create a solution that connects drivers and passengers with complementary daily commutes.",
+            "image": "case/effia-match/126-2004",
+            "alt": "Effia Match — product mockup"
+          },
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              {
+                "image": "case/effia-match/127-219",
+                "alt": "1"
+              },
+              {
+                "image": "case/effia-match/127-220",
+                "alt": "2"
+              },
+              {
+                "image": "case/effia-match/127-221",
+                "alt": "3"
+              },
+              {
+                "image": "case/effia-match/127-222",
+                "alt": "4"
+              },
+              {
+                "image": "case/effia-match/127-223",
+                "alt": "5"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Strategy"
+          },
+          {
+            "type": "text",
+            "text": "Scope"
+          },
+          {
+            "type": "text",
+            "text": "Structure"
+          },
+          {
+            "type": "text",
+            "text": "Skeleton"
+          },
+          {
+            "type": "text",
+            "text": "Surface"
+          },
+          {
+            "type": "text",
+            "text": "Vision Statement"
+          },
+          {
+            "type": "text",
+            "text": "Brainstorming"
+          },
+          {
+            "type": "text",
+            "text": "Navigation Design"
+          },
+          {
+            "type": "text",
+            "text": "Paper Prototype"
+          },
+          {
+            "type": "text",
+            "text": "Moodboard"
+          },
+          {
+            "type": "text",
+            "text": "Wireframes"
+          },
+          {
+            "type": "text",
+            "text": "High-Fidelity\nPrototype"
+          },
+          {
+            "type": "text",
+            "text": "Competitive\nAnalysis"
+          },
+          {
+            "type": "text",
+            "text": "Feature\nPrioritization"
+          },
+          {
+            "type": "text",
+            "text": "Information\nArchitecture"
+          },
+          {
+            "type": "text",
+            "text": "Usability Testing\n1.0"
+          },
+          {
+            "type": "text",
+            "text": "Proto-Personas"
+          },
+          {
+            "type": "text",
+            "text": "Design System"
+          },
+          {
+            "type": "text",
+            "text": "User Flows"
+          },
+          {
+            "type": "text",
+            "text": "User stories"
+          },
+          {
+            "type": "text",
+            "text": "Usability Testing 2.0"
+          },
+          {
+            "type": "text",
+            "text": "High-Fidelity\nPrototype 2.0"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/126-2013",
+            "alt": "Effia Match — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "Strategy",
+            "title": "1."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Vision:"
+          },
+          {
+            "type": "text",
+            "text": "For drivers: Share their commute and parking subscription costs, reduce air pollution, and earn rewards."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "text": "For passengers: Enjoy a better commuting experience than traditional transportation options."
+              },
+              {
+                "text": "For the city: Strengthen urban connectivity, encourage more sustainable mobility, and contribute to reducing environmental impact."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "For EFFIA: Generate additional revenue and establish strategic partnerships that promote sustainable mobility."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Brand identity prism:"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/128-270",
+            "alt": "Physical · Personnality · Minimal Intuitive Calm Mobile-first · Friendly Clear Reassuring Trustworthy · Relationship · Culture · Connection Collaboration Community · Innovative Inclusive Responsible · Reflection · Self image · Modern Conscious Active · Independent Sustainable Community-minded",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Competitive Analysis — Feature Criteria"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/128-273",
+            "alt": "Competitors · Mobile App · Secure Sign-Up · Profile Verification · Vehicle Verification · Ride Preferences · Trip Cost Calculation · Management Fees & Subscriptions · Driver Rewards · Social Features · Loyalty Programs · Customer Support · Partnerships & Integrations",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "User personas"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/133-90",
+            "alt": "Driver · Personality: · Organized · Pragmatic · Curious · Communicative · Age · Profession · Location · Character · 32 years · Interior designer · Brussels, Belgium · Introverted · Goals: · Pain points: · Reduce traffic congestion Reduce air pollution Socialize with passengers Share subscription cos",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/133-91",
+            "alt": "Passager · Personality: · Analytical · Visionary · Adaptable · Collaborative · Age · Profession · Location · Character · 27 years · 27 years · Liège, Belgium · Extroverted · Goals: · Pain points: · Save money Meet new people Travel faster Make journeys more efficient · Overcrowded buses Time-consumi",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Epics & user stories"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/126-2320",
+            "alt": "Effia Match — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/126-2705",
+            "alt": "Effia Match — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Driver",
+                "text": "Route optimization,\nparking subscription management,\nloyalty points\nand eco-friendly rewards"
+              },
+              {
+                "text": "As a driver, I want to offer a ride in my car to save on fuel costs and make the most of my parking subscription."
+              },
+              {
+                "text": "As a driver, I want to share my parking space so that other users can benefit from my private parking spot."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/126-2696",
+            "alt": "Effia Match — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "text",
+            "text": "Effia"
+          },
+          {
+            "type": "section",
+            "label": "Passenger",
+            "title": "Personas\n& Epics",
+            "text": "Promote sustainable mobility\nby connecting users\nwith urban transportation services\nand optimizing space management."
+          },
+          {
+            "type": "text",
+            "text": "Community\nand safety"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/126-2701",
+            "alt": "Effia Match — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "text",
+            "text": "Develop a strategic loyalty program to encourage users to engage more with Effia Match"
+          },
+          {
+            "type": "text",
+            "text": "As a passenger, I want to find a ride in advance so that I can arrive on time for my appointments."
+          },
+          {
+            "type": "text",
+            "text": "User story 1"
+          },
+          {
+            "type": "text",
+            "text": "As a passenger, I want to read other users’ ratings and reviews of a driver before booking a ride to ensure my safety."
+          },
+          {
+            "type": "text",
+            "text": "Use sophisticated behavioral insights to personalize subscription offers and available services"
+          },
+          {
+            "type": "text",
+            "text": "User story 2"
+          },
+          {
+            "type": "text",
+            "text": "As a passenger, I want to join groups or communities based on shared interests"
+          },
+          {
+            "type": "text",
+            "text": "Build a network of partners offering exclusive benefits to enhance the user experience while generating additional revenue through complementary services."
+          },
+          {
+            "type": "text",
+            "text": "As a driver, I want to access a rewards dashboard to track my accumulated points and discover ways to spend them."
+          },
+          {
+            "type": "text",
+            "text": "User story 3"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/133-181",
+            "alt": "Effia Match — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "SCOPE",
+            "title": "2."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Inventaire des fonctionnalités"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Gestion des trajets et covoiturage",
+                "text": "Modèle d’abonnement flexible\n\nCalcul de l’empreinte carbone\n\nProgramme de fidélite\n\nPartenariats (Total energy, Pathé, Starbucks)\n\nSystème de badges et de niveaux\n\n(Récompenses pour contributions utilisateurs)"
+              },
+              {
+                "title": "Chat et communication",
+                "text": "Groupes communautaires\n\nPartager un emplacement privé\n\nHistorique des trajets\n\nAccès sécurisé au parking  (drop zone)\n\nSupport multilingue"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/133-201",
+            "alt": "Effia Match — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "Structure",
+            "title": "3."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "L’architecture de l’information"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/139-218",
+            "alt": "Effia Match — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/139-220",
+            "alt": "Effia Match — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "Skeleton",
+            "title": "4."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Main User flow"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Driver"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/139-230",
+            "alt": "Effia Match — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/139-234",
+            "alt": "Passenger",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/145-286",
+            "alt": "Effia Match — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "SCREENS",
+            "title": "5."
+          },
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              {
+                "image": "case/effia-match/261-3020",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3019",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3018",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3025",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3023",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3021",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3016",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3015",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3017",
+                "alt": "Effia Match — design visual"
+              },
+              {
+                "image": "case/effia-match/261-3014",
+                "alt": "Effia Match — design visual"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/261-3027",
+            "alt": "Effia Match — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Discover"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "MORE"
+          },
+          {
+            "type": "image",
+            "image": "case/effia-match/261-3033",
+            "alt": "Effia Match — design visual",
+            "size": "wide"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "effia",
+      "name": "Effia",
+      "card": "card-effia",
+      "summary": "Predictive Parking Management System",
+      "caseStudy": {
+        "accent": "#ED7308",
+        "seoTitle": "Effia case study",
+        "description": "Predictive Parking Management System",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Effia",
+            "subtitle": "Predictive Parking Management System",
+            "text": "EFFIA is a leading French parking operator and a subsidiary of Keolis. The company provides a comprehensive range of mobility services, including parking reservations, subscription management, ticketless access through licence plate recognition, electric vehicle charging, bicycle parking, and digital payment solutions.\nAs part of a large-scale digital transformation, EFFIA migrated its parking ecosystem to support its Belgian operations. The project focused on modernising the platform, adapting it to Belgian operational requirements, and delivering a seamless experience across web and mobile applications for both customers and back-office teams.",
+            "image": "case/effia/113-548",
+            "alt": "Effia — product mockup"
+          },
+          {
+            "type": "quote",
+            "label": "Client's request",
+            "text": "We're not just migrating a platform; we're building a connected mobility ecosystem that delivers a seamless experience for every user, from drivers to customer support and parking operators.",
+            "author": "Julien Verdin",
+            "role": "Managing Director"
+          },
+          {
+            "type": "section",
+            "num": "01",
+            "label": "The challenge",
+            "title": "Two clocks,\none platform",
+            "text": "Moving a mature French platform to Belgium meant adapting local rules, while keeping\na slow, human-reviewed process and a split-second access moment in the same system."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "tag": "Migrate",
+                "title": "Modernise the core",
+                "text": "A mature ecosystem moved onto a platform built to last."
+              },
+              {
+                "tag": "Adapt",
+                "title": "Belgian operations",
+                "text": "Legal entities, invoicing and subscriptions follow local rules."
+              },
+              {
+                "tag": "Unify",
+                "title": "One experience",
+                "text": "Web, mobile, back office and hardware tell one consistent story."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "num": "02",
+            "label": "The ecosystem",
+            "title": "From request\nto open barrier",
+            "text": "Five modules, two phases.\nMapping who acts, who decides and who executes came before any screen."
+          },
+          {
+            "type": "image",
+            "image": "case/effia/197-592",
+            "alt": "Before arrival · asynchronous, reviewed by people · decision and status return to the customer · Customer · Sultan · Jasmine · Jaafar · PMS · B2C · B2B, web & mobile · Reserve · subscribe · pay · Configure · accept · process · Booking created in the PMS · the PMS record is what the barrier checks · ",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "num": "03",
+            "label": "Users and jobs",
+            "title": "Five audiences,\nfive jobs",
+            "text": "Each audience arrives with a different job to do and a different cost of failure."
+          },
+          {
+            "type": "cards",
+            "columns": 5,
+            "items": [
+              {
+                "tag": "Customer",
+                "title": "Get access",
+                "text": "Subscribe or reserve and be sure the barrier will open."
+              },
+              {
+                "tag": "Back-office",
+                "title": "Decide and bill",
+                "text": "Review requests, resolve claims, issue correct invoices."
+              },
+              {
+                "tag": "Control room",
+                "title": "Let people in",
+                "text": "Verify credentials and keep traffic moving."
+              },
+              {
+                "tag": "Jaafar manager",
+                "title": "Keep sites running",
+                "text": "Manage barriers and their bookings."
+              },
+              {
+                "tag": "Superadmin",
+                "title": "Govern",
+                "text": "Define who can do what,\neverywhere."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "num": "04",
+            "label": "Principles",
+            "title": "Rules\nI designed the system by",
+            "text": "Five modules built over time risk five behaviours. These principles kept them one product."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Clarity",
+                "text": "Every screen has one job, and a request shows the same status in every module."
+              },
+              {
+                "title": "Coherence",
+                "text": "Five modules behave like one product, with the same components, patterns and names for the same things."
+              },
+              {
+                "title": "Compliance",
+                "text": "Belgian rules are built into the structure: legal entities, prorata invoicing, credit notes."
+              },
+              {
+                "title": "Traceability",
+                "text": "Every request, invoice and access change can be followed back to where it came from. Items are archived, never deleted."
+              },
+              {
+                "title": "Resilience",
+                "text": "Every failure has a visible next step: a request that needs more information, a rejected one, a credential that isn’t read."
+              },
+              {
+                "title": "Control",
+                "text": "People make the legal and financial decisions. Roles set who can do what."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "num": "05",
+            "label": "Design system",
+            "title": "One system,\nfive modules",
+            "text": "Navy and orange, shared components and one illustration per module keep five products reading as one."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Navy",
+                "text": "Structure, trust, back office"
+              },
+              {
+                "title": "Orange",
+                "text": "Action and focus"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/effia/198-675",
+            "alt": "Effia — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia/199-1605",
+            "alt": "Effia — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia/218-2672",
+            "alt": "Effia — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia/113-603",
+            "alt": "Effia — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "section",
+            "num": "06",
+            "label": "MODULES",
+            "title": "06"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "SULTAN\nB2B / B2C",
+            "text": "The customer front door. Individuals and businesses reserve, subscribe, pay and manage their contracts, invoices and claims, on web and mobile."
+          },
+          {
+            "type": "image",
+            "image": "case/effia/204-3597",
+            "alt": "Personal information settings · AI assistant conversation · Subscription details · Cart with subscriptions grouped by legal entity",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia/200-3272",
+            "alt": "Effia — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "JASMINE\nBack-office service management",
+            "text": "The decision layer. Back-office teams configure services, accept and process requests, handle claims and issue invoices."
+          },
+          {
+            "type": "image",
+            "image": "case/effia/204-3598",
+            "alt": "Management dashboard · Financial report preview · Global invoices · Data export · Customer details",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/effia/204-3605",
+            "alt": "Customer subscription requests",
+            "size": "natural"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "ALADIN\nParking business logic",
+            "text": "The access decision. When a QR code or card is presented, Aladin applies the parking rules together with Jaafar and tells the barrier what to do."
+          },
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              {
+                "image": "case/effia/211-4310",
+                "alt": "Resend access QR code"
+              },
+              {
+                "image": "case/effia/211-4298",
+                "alt": "Add a new car park"
+              },
+              {
+                "image": "case/effia/211-4292",
+                "alt": "Edit quota per car park"
+              },
+              {
+                "image": "case/effia/211-4304",
+                "alt": "Add a new on-street zone"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "JAAFAR\nPMS and hardware management",
+            "text": "The bridge to the physical world. Jaafar creates validated bookings in the PMS and manages the barrier hardware on site."
+          },
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              {
+                "image": "case/effia/212-4324",
+                "alt": "CloudGate logs table"
+              },
+              {
+                "image": "case/effia/212-4336",
+                "alt": "Access parameter details"
+              },
+              {
+                "image": "case/effia/212-4330",
+                "alt": "Add a CloudGate"
+              },
+              {
+                "image": "case/effia/212-4342",
+                "alt": "Test ticket management"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "tag": "Experience",
+                "title": "Interface",
+                "text": "Systems\n\nFlows and logic\n\nScreens across the platform\n\nDesign system\n\nMapped the five modules, their audiences and the request lifecycle\n\nDesigned customer web and mobile screens, back-office tools and control-room interfaces, from first wireframe to final UI.\n\nBuilt the shared components, status tags and illustrations that make five modules read as one product."
+              },
+              {
+                "tag": "Prototyping",
+                "title": "COMMUNICATION",
+                "text": "Vision\n\nInteractive prototypes\n\nWorking with the client\n\nKPIs and UX ideas\n\nWorked directly with the client’s back-office teams to align on needs, test the screens and confirm they matched the requirements.\n\nProposed new KPIs and ways to improve the user experience across all five modules.\n\nBuilt interactive prototypes as self-contained files, so each flow could be explored in a browser."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gomycity",
+      "name": "GoMyCity",
+      "card": "card-gomycity",
+      "summary": "Urban mobility app",
+      "caseStudy": {
+        "accent": "#5FB0E8",
+        "seoTitle": "GoMyCity case study",
+        "description": "Urban mobility app",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "GoMyCity",
+            "subtitle": "City life, simplified",
+            "text": "Go-My-City is an integrated Mobility-as-a-Service (MaaS) platform designed to transform how people move through cities. By bringing parking, public transport, EV charging and carpooling into one connected ecosystem, it simplifies the entire mobility experience for citizens, making urban travel more accessible, seamless and sustainable.\n\nBeyond the citizen experience, the platform provides businesses, parking operators and municipalities with dedicated back-office tools and AI-powered solutions to manage operations, optimize resources and make smarter decisions. By connecting previously fragmented mobility services, Go-My-City creates a unified ecosystem that benefits both the people who move through cities and the organizations that keep them moving.",
+            "image": "case/gomycity/242-723",
+            "alt": "GoMyCity — product mockup"
+          },
+          {
+            "type": "section",
+            "label": "01 · The problem",
+            "title": "Four services, four apps,\nno single view"
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/253-42",
+            "alt": "Gomycity — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "A fragmented market",
+                "text": "Carpooling, public transport, EV charging and parking are each managed separately, with no end-to-end solution."
+              },
+              {
+                "title": "No prediction, no AI",
+                "text": "Users lose time looking for a spot, and cities lose revenue because demand is never forecast."
+              },
+              {
+                "title": "Heavy processes for businesses",
+                "text": "No automated VAT, no ERP integration and no centralised visibility across employee mobility."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Urban mobility is managed in silos. Citizens juggle several tools,\nand cities and companies have no shared picture of what is happening."
+          },
+          {
+            "type": "text",
+            "text": "02 · Research\n\nWhat the market data says\n\n80%\n\n€5.3bn\n\n42%\n\nof Belgians called the mobility situation “deplorable” in a La Libre / UCM survey (2019).\n\nestimated yearly cost of traffic congestion in Belgium in 2024: lost time, fuel and emissions.\n\nof European smart parking spending is drivenby municipalities (2024).\n\n$16.9bn →$148.9bn\n\n€1.5tn\n\n30%\n\nprojected growth of the European MaaS market between 2024 and 2033.\n\nof investment needed for sustainable mobility in Europe by 2050 (EIT Urban Mobility).\n\nof the global smart mobility market is represented by Europe.\n\nSources: Mordor Intelligence, ResearchAndMarkets, EIT Urban Mobility, Belgian Mobility Dashboard / RTBF, The Brussels Times."
+          },
+          {
+            "type": "text",
+            "text": "Six figures framed the opportunity: citizen frustration, the cost of congestion, public spending and the growth of mobility-as-a-service."
+          },
+          {
+            "type": "section",
+            "label": "03 · Audiences",
+            "title": "Three audiences, three jobs"
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/253-109",
+            "alt": "Gomycity — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "B2C · Commuters and drivers",
+                "text": "Find, pay and move in one app. Acquisition through search\nand social ads, plus QR codes on parking sites."
+              },
+              {
+                "title": "B2B · Companies and operators",
+                "text": "White-label SaaS for parking and fleet operators, with yield management, VAT handling and business travel tools."
+              },
+              {
+                "title": "B2G · Municipalities",
+                "text": "Data, AI and license plate recognition for smart cities, built on an open API that connects to existing systems."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The same platform has to serve very different needs,\nso each audience got its own value and its own way in."
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/253-536",
+            "alt": "04 · Competitive landscape · Nobody covers the full journey · I compared GoMyCity with the five main parking players in Belgium. Each is strong on one slice, and none combines all of them. · Features · GoMyCity · 4411 · Yellowbrick · EasyPark · Indigo Neo · BePark · On-street · Yes · Yes · Yes · No ",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "05 · The solution",
+            "title": "One platform, eight modules"
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/253-284",
+            "alt": "Gomycity — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "text": "Predictive parking\nand dynamic pricing"
+              },
+              {
+                "text": "Public transport\nticketing"
+              },
+              {
+                "text": "EV charging\n(OCPI compliant)"
+              },
+              {
+                "text": "Carpooling\nand event matchmaking"
+              },
+              {
+                "text": "On-street and off-street\npayments"
+              },
+              {
+                "text": "License plate\nrecognition"
+              },
+              {
+                "text": "Open API\nfor partners"
+              },
+              {
+                "text": "Full back-office\nplatform"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "The product scope was defined around the full urban journey,\nwith the same platform serving the app, the back-office and partners."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "End-to-end",
+                "text": "Parking, transport, charging\nand carpooling together."
+              },
+              {
+                "title": "Predictive",
+                "text": "AI forecasts demand\nand optimises revenue."
+              },
+              {
+                "title": "Municipal",
+                "text": "LPR-based services for cities."
+              },
+              {
+                "title": "White-label",
+                "text": "SaaS offer for operators\nand mobility providers."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "06 · Product",
+            "title": "An app built around the map",
+            "text": "A bottom navigation (Home, Parking, Carpool, Transport, Account) lets people switch mode without leaving the map."
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/259-2619",
+            "alt": "Gomycity — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "07 · Strategy and execution",
+            "title": "Positioning and focus"
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/253-380",
+            "alt": "Gomycity — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Positioning",
+                "text": "“Belgium’s multimodal mobility super app”, built on advanced UX, simplicity and innovation."
+              },
+              {
+                "title": "Alternative to the incumbent",
+                "text": "A more modern and efficient alternative for cities, using AI for space utilisation and operational gains."
+              },
+              {
+                "title": "Product focus",
+                "text": "A mobility wallet and business travel management with budget integration."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Active users",
+                "text": "Measures engagement and B2C traction."
+              },
+              {
+                "title": "Free to premium",
+                "text": "Tracks conversion to recurring use."
+              },
+              {
+                "title": "Deployments",
+                "text": "Operators and cities onboarded."
+              },
+              {
+                "title": "Multimodal use",
+                "text": "Carpooling and soft mobility adoption."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Belgium first, then Europe. The strategy sets one clear position and a product focus that follows from the research."
+          },
+          {
+            "type": "section",
+            "label": "08 · Roadmap",
+            "title": "24 months, six steps",
+            "text": "The plan starts with the app and two pilot cities,\nthen adds each mobility mode before scaling."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Months 1–2",
+                "text": "Launch on App Store\nand Google Play"
+              },
+              {
+                "title": "Months 3–6",
+                "text": "Two pilot municipalities"
+              },
+              {
+                "title": "Months 6–9",
+                "text": "Public transport and EV\ncharging"
+              },
+              {
+                "title": "Months 9–11",
+                "text": "Carpooling and soft\nmobility"
+              },
+              {
+                "title": "Months 12–18",
+                "text": "Field vehicles and plate\nscanning"
+              },
+              {
+                "title": "Months 18–24",
+                "text": "Expansion and\nfundraising"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/258-1949",
+            "alt": "Gomycity — design visual",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "MORE"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Discover"
+          },
+          {
+            "type": "image",
+            "image": "case/gomycity/258-1955",
+            "alt": "Gomycity — design visual",
+            "size": "wide"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cube",
+      "name": "Cube",
+      "card": "card-cube",
+      "summary": "All-in-one SaaS for accounting firms",
+      "caseStudy": {
+        "accent": "#6EA8FF",
+        "seoTitle": "Cube case study",
+        "description": "All-in-one SaaS for accounting firms",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Cube",
+            "subtitle": "all-in-one for accounting firms",
+            "text": "CUBE is an all-in-one SaaS platform for accounting firms, fiduciaries, and in-house finance teams. It centralises client files, automates recurring tasks, and secures exchanges in a single workspace.\nBuilt for Belgian ITAA-certified firms, the platform had to meet strict compliance requirements. The project covered the brand identity, the website, and the product experience, from Superadmin and Admin interfaces to client onboarding flows, turning complex accounting workflows into a clear and reliable experience.",
+            "image": "case/cube/314-68",
+            "alt": "Cube — product mockup"
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-69",
+            "alt": "Cube — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "section",
+            "num": "01",
+            "label": "THE PROBLEM",
+            "title": "A regulated profession,\nrun across\nscattered tools",
+            "text": "Accounting firms manage client files, compliance checks, accounting and tax work, and daily exchanges, often in separate tools. The goal was to bring all of it into one space where files are centralised, repetitive tasks are automated, and exchanges with clients are secure."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "tag": "Centralise",
+                "title": "Client files in one place",
+                "text": "One record per client and file, shared by every module."
+              },
+              {
+                "tag": "Automate",
+                "title": "Fewer repetitive tasks",
+                "text": "Recurring steps handled by the platform, not by hand."
+              },
+              {
+                "tag": "Secure",
+                "title": "Safe exchanges",
+                "text": "Communication and documents kept inside the workspace."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "num": "02",
+            "label": "Users & roles",
+            "title": "Four roles,\nfour different needs",
+            "text": "Each role sees a different version of the platform. Defining who does what came before any screen."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "tag": "ROLE  1",
+                "title": "Superadmin",
+                "text": "Sets up firms and manages platform-level access"
+              },
+              {
+                "tag": "ROLE  2",
+                "title": "Admin",
+                "text": "Runs the firm: users, settings, and oversight."
+              },
+              {
+                "tag": "ROLE  3",
+                "title": "Accountant",
+                "text": "Works on client files day to day."
+              },
+              {
+                "tag": "ROLE  4",
+                "title": "Client",
+                "text": "Shares documents and follows their file."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "num": "03",
+            "label": "Key flow",
+            "title": "Onboarding a client,\nstep by step",
+            "text": "The most critical journey is adding a client, because compliance checks happen here. It became the reference flow for the whole product."
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-225",
+            "alt": "Client · Contacts · Dossier · UBO · Risk assessment · Letter of engagement · 1 · 2 · 3 · 4 · 5 · 6",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "num": "04",
+            "label": "Constraints",
+            "title": "Rules\nthat shape the product",
+            "text": "The profession's rules had to be built into the structure, so the interface could guide users instead of relying on them to remember."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "tag": "Compliance",
+                "title": "ITAA requirements",
+                "text": "Mandatory checks and documents before work can start"
+              },
+              {
+                "tag": "GATING",
+                "title": "Modules that unlock",
+                "text": "Accounting and Tax become available only at the right stage of a file"
+              },
+              {
+                "tag": "Integrity",
+                "title": "Protected records",
+                "text": "Some records can only be added to, never edited or erased"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "num": "05",
+            "label": "STRUCTURE",
+            "title": "From 36 classes\nto a clear product structure",
+            "text": "With the roles, flows, and rules defined, I mapped the whole platform as a class diagram. It's a designer's view: which objects exist and how they relate, keeping only what appears in the interface or drives a rule."
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-177",
+            "alt": "Set the purpose · 1 · A readable map for designing screens, with no technical fields. · List every class once · 2 · Name, block, one-line meaning, before drawing · Section by block · 3 · 7 color-coded blocks, gated ones clearly marked · UML class diagram · blurred for confidentiality · Find the anch",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-278",
+            "alt": "Cube — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "section",
+            "num": "06",
+            "label": "FROM STRUCTURE TO SCREENS",
+            "title": "Flows, Wireframes\nand interface",
+            "text": "The structure fed directly into the screens."
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-279",
+            "alt": "Cube — design visual",
+            "size": "full"
+          },
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              {
+                "image": "case/cube/314-414",
+                "alt": "Cube — design visual"
+              },
+              {
+                "image": "case/cube/314-415",
+                "alt": "Cube — design visual"
+              },
+              {
+                "image": "case/cube/314-416",
+                "alt": "Cube — design visual"
+              },
+              {
+                "image": "case/cube/314-417",
+                "alt": "Cube — design visual"
+              },
+              {
+                "image": "case/cube/314-418",
+                "alt": "Cube — design visual"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-523",
+            "alt": "Cube — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "num": "07",
+            "label": "BRAND IDENTITY",
+            "title": "A brand as rigorous\nas the profession",
+            "text": "Accounting firms trust what is precise, stable and traceable. The identity had to carry those values before a single screen was opened, and stay consistent from the website to the product."
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-297",
+            "alt": "Cube — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-347",
+            "alt": "Design process · 1 · Translate · 2 · Explore · 3 · Select · 4 · Systemise · The interlocking cube: one container for every file, and a system of connected parts. · Modular, secure, compliant became geometry, depth and structure. · Faceted cube, flat isometric cube, layered cube in a softer tone. · L",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-322",
+            "alt": "EXPLORED · SELECTED",
+            "size": "wide"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "tag": "Symbol",
+                "title": "Structure, containment, depth",
+                "text": "An isometric cube with an inner cube, built from interlocking planes."
+              },
+              {
+                "tag": "Wordmark",
+                "title": "Stable, readable, institutional",
+                "text": "A wide geometric sans in capitals, set to sit beside the symbol at any size."
+              },
+              {
+                "tag": "Palette",
+                "title": "Calm, trusted, flexible",
+                "text": "Four blues from Deep Ocean Blue to Ice Blue, working on dark UI and light surfaces."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Color palette"
+          },
+          {
+            "type": "image",
+            "image": "case/cube/314-405",
+            "alt": "Cube — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "Deep\nOcean Blue",
+                "text": "#0A1F44"
+              },
+              {
+                "title": "Deep\nSapphire",
+                "text": "#123B73"
+              },
+              {
+                "title": "Azure\nNavy",
+                "text": "#1E5AA8"
+              },
+              {
+                "title": "Ice Blue",
+                "text": "#E6F0FF"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "storycodes",
+      "name": "Storycodes.io",
+      "card": "card-storycodes",
+      "summary": "Storycodes platform",
+      "caseStudy": {
+        "accent": "#B58CFF",
+        "seoTitle": "Storycodes.io case study",
+        "description": "Storycodes platform",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Storycodes.io",
+            "subtitle": "Where surfaces become portals",
+            "text": "Storycodes turns the QR code from a plain black-and-white square into a branded, artistic entry point to a digital story. A business designs a QR that looks like its identity, attaches an interactive experience to it, and puts it on a surface such as packaging, print or signage. A scan opens a \"portal\" to that experience, and the platform then measures what happens.\n\nMy role: I designed the visual identity, the official homepage and the full user journey for creating artistic QR codes, from sign-up to the dashboard and the campaign builder.",
+            "image": "case/storycodes/297-4356",
+            "alt": "Storycodes.io — product mockup"
+          },
+          {
+            "type": "image",
+            "image": "case/storycodes/146-357",
+            "alt": "Storycodes — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Product PREVIEW"
+          },
+          {
+            "type": "image",
+            "image": "case/storycodes/160-35",
+            "alt": "Storycodes — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/storycodes/160-34",
+            "alt": "Storycodes — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "image",
+            "image": "case/storycodes/149-3334",
+            "alt": "Storycodes — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/storycodes/160-33",
+            "alt": "Storycodes — design visual",
+            "size": "full"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "matchin",
+      "name": "Match’in",
+      "card": "card-matchin",
+      "summary": "Sports matchmaking app",
+      "caseStudy": {
+        "accent": "#16D4F5",
+        "seoTitle": "Match’in case study",
+        "description": "Sports matchmaking app",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Match’in",
+            "subtitle": "a padel matchmaking app",
+            "text": "Padel is played two against two. Every match means finding three other players of a similar level, a club with a free court at a time that suits everyone, and a fair way to split the cost.\n\nThat coordination usually falls on one person. MATCH’IN puts the whole chain in one app: find the players, find the court, pay, play, record the result.\n\nThe first release covers the player journey, the matching engine, booking, payment, club management and match follow-up, for padel only.",
+            "image": "case/matchin/284-3038",
+            "alt": "Match’in — product mockup"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "1"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "The challenge"
+          },
+          {
+            "type": "text",
+            "text": "Organizing a padel match is a small project in itself, and it usually lands on one person."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "A padel match takes four people,\none court and one payment.\nSomeone has to organize all three."
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-561",
+            "alt": "Find players · Find a court · Split and pay · Play and record · Three others of a similar level, in the right zone. · A club with a free slot that suits everyone. · Each share collected before the booking is confirmed. · Court access, live status, then a validated result.",
+            "size": "wide"
+          },
+          {
+            "type": "text",
+            "text": "Release 1 scope\n\nPlayer journey\n\nMatching engine\n\nBooking\n\nPayment\n\nClub management\n\nMatch follow-up"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "2"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Goals and principles"
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-2576",
+            "alt": "Matchin — design visual",
+            "size": "natural"
+          },
+          {
+            "type": "text",
+            "text": "Four design goals translate the problem into decisions the interface and the rules can be checked against."
+          },
+          {
+            "type": "text",
+            "text": "Take the load off the organizer\n\nOne person should not chase players, compare clubs and collect money.\nThe app proposes candidates, ranks courts and tracks every payment.\n\nMake money fair and visible\n\nThe recap shows the total and every share before anyone commits. Players pay their own share, or the organizer covers several.\n\nLeave no dead ends\n\nEvery exception has a next step: widen the criteria, ask for another court,\nreplace a player, wait for a result.\n\nKeep the interface calm\n\nFew colors, short sentences and one main action per screen, so the match\nis the focus and not the app."
+          },
+          {
+            "type": "section",
+            "label": "More meaning.",
+            "title": "Less noise."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Community first",
+                "text": "People meet people. Technology is the tool, the human is the point."
+              },
+              {
+                "title": "Premium, never elitist",
+                "text": "Sober, reliable and open to every level."
+              },
+              {
+                "title": "Plain language",
+                "text": "Short sentences, action verbs, no financial or technical jargon."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "3"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Who uses it, and when"
+          },
+          {
+            "type": "text",
+            "text": "The workflow involves four roles. Each one needs different information at a different moment."
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-2634",
+            "alt": "Goal · Design response · O · Put a match together without chasing people or comparing clubs by hand. · Five ranked candidates, three picks. Ranked court proposals. A recap before commitment, and the option to cover several shares. · Organizer · Builds the match · Goal · Design response · J · Know wh",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "4"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "The workflow, end to end"
+          },
+          {
+            "type": "text",
+            "text": "One flow covers sign-up to a closed match. I drew it first because every screen, state and rule in the app comes from it."
+          },
+          {
+            "type": "section",
+            "num": "4",
+            "label": "phases",
+            "title": "4"
+          },
+          {
+            "type": "section",
+            "num": "23",
+            "label": "steps",
+            "title": "23"
+          },
+          {
+            "type": "section",
+            "num": "9",
+            "label": "decision points",
+            "title": "9"
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-2735",
+            "alt": "Player action · System step · Decision · Exception · Milestone",
+            "size": "natural"
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-2755",
+            "alt": "1 · 2 · 3 · 4 · Account and profile · Matching and team · Court, slot and payment · Confirmation and follow-up · Ends with a saved, eligible profile and a launched match. · Ends with a complete team of four. · Ends with the full payment confirmed. · Ends with a validated result and a closed match. ·",
+            "size": "wide"
+          },
+          {
+            "type": "text",
+            "text": "This is a readable rebuild of the diagram I drew for the project."
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "5"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Information architecture"
+          },
+          {
+            "type": "text",
+            "text": "Five tabs organized around what a player is trying to do, plus an onboarding path before the tabs appear."
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-3133",
+            "alt": "MATCH’IN app · Onboarding · Home · Matches · Invitations · Wallet · Profile · Before the tabs · Launch a match · Everything about a match · Requests to join · Money · The player · Sign up or sign in · Sport, padel preselected · Upcoming and past · Received invitations · Points balance · Player data ",
+            "size": "wide"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "Six modules behind the screens",
+                "text": "Account and profile\n\nSign-up, account type, completion, eligibility\n\n1\n\n2\n\n3\n\n4\n\nFilters, ranks and proposes players. Runs again\nfor replacements\n\nMatching engine\n\n1\n\n2\n\n3\n\n4\n\nFinds and ranks courts and slots, builds the\nrecap\n\nCourt search\n\n1\n\n2\n\n3\n\n4\n\nBooking and payment\n\nSplits the cost, collects shares, handles expiry\n\n1\n\n2\n\n3\n\n4\n\nNotifications, calendar,\nchat\n\nInvites players, fills calendars, opens the\nprivate chat\n\n1\n\n2\n\n3\n\n4\n\nMatch follow-up\n\nCourt access, live status, result, profile update\n\n1\n\n2\n\n3\n\n4"
+              },
+              {
+                "title": "Objects and their states",
+                "text": "Match\n\nDraft\n\nProposed\n\nInvitations sent\n\nFull\n\nPayment pending\n\nConfirmed\n\nIn progress\n\nFinished\n\nCancelled\n\nPayment\n\nNot started\n\nPending\n\nSucceeded\n\nFailed\n\nRefunded\n\nInvitation\n\nReceived\n\nAccepted\n\nDeclined\n\nExpired\n\nEvery state has a name in the product, a badge in the interface and a rule in the\nlogic."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-3434",
+            "alt": "Matchin — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "6"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Account creation"
+          },
+          {
+            "type": "text",
+            "text": "Six screens define the account setup experience, guiding users through their preferences and shaping their initial experience with the app.\nThe interfaces are written in French, the language of the app."
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-3442",
+            "alt": "9:41 · Résultat · Score du match · 2 – 0 · Équipe A · Équipe B · 6-4, 6-3 · NO · Nora · Validé · KB · Karim · Validé · LM · Léa · En attente · YD · Yanis · En attente · Sans validation, le score expire dans 24 h. · Valider le score · Skill Level · Court Side · Play Style · Availability · Location & ",
+            "size": "full"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "7"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "When things that can go wrong"
+          },
+          {
+            "type": "text",
+            "text": "Every exception in the workflow has its own state, so no player lands on a dead end. Four examples."
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-1992",
+            "alt": "Pas assez de joueurs compatibles · Paiement expiré · Le montant total n’a pas été réuni à temps. Choisis la suite. · Seulement 3 profils proches de ton niveau pour l’instant. · Élargir les critères · Relancer plus tard · Relancer le match · Remplacer un joueur · Empty state · Error state · Fewer tha",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "8"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Identity and design system"
+          },
+          {
+            "type": "text",
+            "text": "Starting from a single logo in a PDF document, I built the complete brand book and scalable UI design system from the ground up; defining the color palette, typography, iconography, and reusable component library to ensure visual consistency across the entire product."
+          },
+          {
+            "type": "section",
+            "label": "Built as a small story.",
+            "title": "Logo"
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-2111",
+            "alt": "Marker · The place. · Two players · The meeting. · Triangle · “Play”, the move into action. · MATCH and IN · The game, and to enter and take part.",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "Few colors, each with a job.",
+            "title": "Color"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "text": "Midnight Blue"
+              },
+              {
+                "text": "#081A33\nCovers, banners, premium backgrounds"
+              },
+              {
+                "text": "Match’IN Blue"
+              },
+              {
+                "text": "#0D4E91\nTitles and key elements"
+              },
+              {
+                "text": "Match Cyan"
+              },
+              {
+                "text": "#16D4F5\nAccents, buttons, lines"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "White 70%\n\nNight 20%"
+          },
+          {
+            "type": "text",
+            "text": "Match’IN Blue takes 7% and Cyan 3%. Neutrals stay white, light grey, mid grey and\nanthracite."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "text": "Cyan scale"
+              },
+              {
+                "text": "Blue scale"
+              },
+              {
+                "text": "Night scale"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "Success\n\nAttention\n\nError",
+            "title": "Typography",
+            "text": "Two families, aligned left, never justified."
+          },
+          {
+            "type": "section",
+            "label": "H1, Montserrat ExtraBold 32",
+            "title": "Titre principal"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "Chapitre",
+                "text": "H2, Montserrat ExtraBold 24"
+              },
+              {
+                "title": "H3, Montserrat SemiBold 18",
+                "text": "Sous-section"
+              },
+              {
+                "title": "Body, Inter Regular, line height 1.35",
+                "text": "Corps de texte lisible, paragraphes courts."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "4/4 joueurs"
+          },
+          {
+            "type": "text",
+            "text": "Figure, Montserrat ExtraBold, cyan"
+          },
+          {
+            "type": "section",
+            "label": "Built once, reused on every screen.",
+            "title": "Components"
+          },
+          {
+            "type": "image",
+            "image": "case/matchin/285-2242",
+            "alt": "Buttons · Status badges · Inputs, default and focus · Brouillon · Proposé · Prénom · Lancer MATCH’IN · Voir plus · Paiement en attente · Confirmé · Nora · Autre créneau · Indisponible · Complet · Annulé · Ville · Bruxelles · Progress and segmented control · Selection rows · Match card · Padel · Nive",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "Mobile base 390 × 844.",
+            "title": "Foundations"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "tag": "Spacing, 4 px unit",
+                "title": "4",
+                "text": "8\n\n12\n\n16\n\n20\n\n24\n\n32\n\n20 px screen margins."
+              },
+              {
+                "title": "Radius",
+                "text": "12\nbutton\n\n16\ncard\n\npill\n\nRounded corners, no shadows or gradients on\nicons."
+              },
+              {
+                "title": "Touch targets",
+                "text": "44 pt\niOS\n\n48 dp\nAndroid\n\nMinimum size for any tappable element."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "Contrast measured, not assumed.",
+            "title": "Accessibility"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "17.4:1",
+                "text": "Text on dark screens\n\nWhite on Midnight\n\nAAA"
+              },
+              {
+                "title": "Button labels",
+                "text": "Midnight on Cyan\n\n9.8:1\n\nAAA"
+              },
+              {
+                "title": "8.3:1",
+                "text": "AAA\n\nHeaders and buttons\n\nWhite on Blue"
+              },
+              {
+                "title": "Titles and links on light",
+                "text": "Blue on white\n\n8.3:1\n\nAAA"
+              },
+              {
+                "title": "Soft blue-grey",
+                "text": "7.9:1\n\nAAA\n\nSecondary text on dark"
+              },
+              {
+                "title": "1.8:1",
+                "text": "Fails\n\nNever used for text on white. Cyan stays a fill and an accent.\n\nCyan on white"
+              },
+              {
+                "title": "Never color alone",
+                "text": "Every state carries a word: Complet,\n\nConfirmé, Annulé. Color only reinforces it."
+              },
+              {
+                "title": "Comfortable targets",
+                "text": "At least 44 pt on iOS and 48 dp on Android for\n\nanything tappable."
+              },
+              {
+                "title": "Readable text",
+                "text": "Left-aligned, short paragraphs, plain verbs.\n\nNever justified."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "Mapped so they can be settled.",
+            "title": "Two source documents"
+          },
+          {
+            "type": "text",
+            "text": "The client’s editorial document and product charter use slightly different colors\nand fonts. I listed every gap so the client can decide before the UI is locked."
+          },
+          {
+            "type": "text",
+            "text": "Editorial document\n\nProduct charter"
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "tag": "Night blue",
+                "title": "#081A33",
+                "text": "#071831"
+              },
+              {
+                "tag": "Cyan",
+                "title": "#16D4F5",
+                "text": "#1CC7E0"
+              },
+              {
+                "tag": "Identity blue",
+                "title": "#0D4E91",
+                "text": "None. A turquoise #00A8C7 appears instead."
+              },
+              {
+                "tag": "Typefaces",
+                "title": "Montserrat and Inter",
+                "text": "Inter only"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "9"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "What comes next"
+          },
+          {
+            "type": "text",
+            "text": "Release 1 is padel only. The design is in progress."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gobi",
+      "name": "Gobi",
+      "card": "card-gobi",
+      "summary": "PHP project",
+      "caseStudy": {
+        "accent": "#7FD4FF",
+        "seoTitle": "Gobi case study",
+        "description": "PHP project",
+        "blocks": [
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              {
+                "image": "case/gobi/296-1256",
+                "alt": "Gobi — design visual"
+              },
+              {
+                "image": "case/gobi/296-1898",
+                "alt": "Gobi — design visual"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Ecobranding report"
+          },
+          {
+            "type": "text",
+            "text": "PHP (Recyc PHP), based in Drummondville, Quebec, recycles industrial rejects from adult incontinence briefs and baby diapers. It separates them into fluff pulp, plastic films and super absorbent polymer, a chemical called sodium polyacrylate that can absorb more than 150 times its own weight in water. The plant exports worldwide thanks to its proximity to the Montreal Port. Its CEO describes the model as circular economy: one company's waste becomes another's raw material, and the finished product gains added value. GOBI, closely connected to PHP, shares the same commitment to sustainability and innovation.\nFor both projects, I was responsible for the UX/UI design. I started by translating each logo into a brand book, which gave the interfaces a consistent visual foundation. From there, I designed websites that turn a technical subject into something clear and inviting. The PHP site includes direct online purchase, and the molecular structure in its identity follows the real nomenclature of sodium polyacrylate, so the science behind the material is built into the design. For GOBI, I applied the same attention to detail so that every element reflects its mission of sustainability and recycling excellence.\nThe result is a pair of coherent, user-friendly interfaces that invite visitors to explore an innovative use of super absorbent polymers."
+          },
+          {
+            "type": "text",
+            "text": "Ecobranding approach\n\nBrand Identity and Values\n\nTarget Audience Analysis\n\nLogo Design\n\nUI Website Design\n\nSocial Media Management Plan\n\nSustainability Messaging\n\nMeasurement and Evaluation"
+          },
+          {
+            "type": "text",
+            "text": "The report is split\ninto 8 chapters"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2513",
+            "alt": "Ecobranding approach · Our EcoBranding approach for PHP and GOBI goes beyond aesthetics. It embodies our deep commitment to sustainability, innovation, and environmental responsibility. Through our logo, website, and social media designs, we aim to inspire eco-conscious choices and highlight the tra",
+            "size": "wide"
+          },
+          {
+            "type": "text",
+            "text": "Eco-friendly branding has taken center stage as consumers increasingly prioritize sustainability when making purchasing decisions. This trend highlights the importance of businesses embracing environmentally responsible practices to\nstay relevant and meet consumer expectations.\nGOBI and Recyc PHP Inc. ‘s approach not only addresses the issue of waste generated by diapers but also showcases a commitment to sustainability and resource conservation. These companies’ efforts resonate with conscious consumers who seek products and services that align with their environmental values.\n\nThe importance of eco-friendly\nbranding in today's market"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2881",
+            "alt": "Brand Identity and Values · GOBI and Recyc PHP Inc. have a distinct brand identity that sets them apart in the market. Their brand identity is characterized by their commitment to sustainability, innovation, and environmental responsibility. · Core Values and Mission: · Unique Selling Proposition (U",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2882",
+            "alt": "Target Audience  Analysis · We conduct thorough market research to identify businesses interested in sustainable solutions. By analyzing demographic and psychographic data, we create detailed buyer personas that guide our tailored brand communication. This targeted approach ensures our messaging res",
+            "size": "wide"
+          },
+          {
+            "type": "text",
+            "text": "Logo Design"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2800",
+            "alt": "4.1. Recyc PHP inc.’s logo · The design elements of a logo play a significant role in conveying the brand's message and values. In the case of Recyc PHP Inc., the logo's composition of three circles showcases the concept of absorption, representing the super-absorbent polymer. This design choice vis",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2883",
+            "alt": "4.2. GOBI’s logo · GOBI's logo, consisting of three circles - a filled circle and two empty circles, carries symbolic meaning. The filled circle represents the super-absorbent polymer's absorption power, emphasizing GOBI's core offering. The surrounding empty circles symbolize recycling and sustaina",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Typography:"
+          },
+          {
+            "type": "text",
+            "text": "Body Copy\n\nHeadings\n\nA B C D E F G H I J K L M N\nO P Q R S T U V W X Y Z\n\nA B C D E F G H I J K L M N\nO P Q R S T U V W X Y Z\n\na b c d e f g h i j k l m n\no p q r s r u v w x y z\n\na b c d e f g h i j k l m n\no p q r s r u v w x y z"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Websites"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "5.1. Recyc PHP inc.’s UI"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2887",
+            "alt": "Gobi — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "5.2. GOBI’s UI"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "5.2.1 Light version"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2890",
+            "alt": "Gobi — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "5.2.2 Dark version"
+          },
+          {
+            "type": "image",
+            "image": "case/gobi/296-2892",
+            "alt": "Gobi — design visual",
+            "size": "wide"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "forever-connected",
+      "name": "Forever Connected",
+      "card": "card-forever-connected",
+      "summary": "Memorial QR plaques",
+      "caseStudy": {
+        "accent": "#C9A27E",
+        "seoTitle": "Forever Connected case study",
+        "description": "Memorial QR plaques",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Forever Connected",
+            "subtitle": "A new way to remember",
+            "text": "When someone we love is gone, what's left of them is scattered. Photos sit in old albums, stories in the pages of a diary, videos on a phone no one turns on anymore. Each piece holds a little of who they were, but nothing brings them together.\nForeverConnected does. It gathers those memories in one place: a memorial page that feels like them, where family and friends can add their own stories and the whole picture slowly comes together. Linked to it is an artistic QR keepsake, a small object you can place beside a photo, on an urn, or on a stone. With a single scan, anyone can find their way back to the page, today or years from now.\nIt's a quiet way to keep someone close, and a place to return to whenever you need them.",
+            "image": "case/forever-connected/297-9089",
+            "alt": "Forever Connected — product mockup"
+          },
+          {
+            "type": "image",
+            "image": "case/forever-connected/297-10105",
+            "alt": "A NEW WAY TO REMEMBER · Award Winner · Keep Their Memory Alive, Forever · Dutch Funeral Awards 2025 · When you lose someone, memories are scattered everywhere photos in albums, stories in diaries, videos on old devices. ForeverConnected helps you bring everything together in one beautiful online mem",
+            "size": "full"
+          },
+          {
+            "type": "image",
+            "image": "case/forever-connected/297-9443",
+            "alt": "WHAT'S INCLUDED · Everything You Need for a Lasting Tribute · Each memorial package includes a digital tribute page · and a beautifully crafted QR memorial object · Digital Memorial Website · Artistic QR Design · Secure & Flexible · Create a beautiful online tribute with photos, videos, stories, and",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/forever-connected/297-10126",
+            "alt": "Collections · How it works · My QR · About Us · Partners · United States | USD $ · English",
+            "size": "wide"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cogenis",
+      "name": "Cogenis Consulting",
+      "card": "card-cogenis",
+      "summary": "Consulting firm website",
+      "caseStudy": {
+        "accent": "#5A9EE0",
+        "seoTitle": "Cogenis Consulting case study",
+        "description": "Consulting firm website",
+        "blocks": [
+          {
+            "type": "intro",
+            "label": "Context",
+            "title": "Cogenis Consulting",
+            "subtitle": "Consulting, Engineering, Solutions.",
+            "text": "COGENIS Consulting is an industrial engineering consulting firm that helps industrial clients improve their performance by combining strategic consulting with operational excellence. Its offer covers three needs: tailored engineering solutions, staffing, and training programs. The promise is a partner that helps clients overcome obstacles and move their next projects forward.\n\nMy role: I created the full brand: the complete brand book, the visual identity, the website, and a set of social media post templates, so the company looks consistent from first impression to ongoing communication.",
+            "image": "case/cogenis/297-12020",
+            "alt": "Cogenis Consulting — product mockup"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "The market",
+            "text": "COGENIS sells into a sector where the constraint is people and skills, which is where its three services meet."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "A skills shortage",
+                "text": "In the 2026 Manufacturing Outlook Study, 79% of manufacturing executives named the skilled labor shortage as their biggest challenge. A KPMG survey of US manufacturers found engineering and technical design expertise among the hardest skills to find, cited by 36% of respondents."
+              },
+              {
+                "title": "Talent\nas a performance lever",
+                "text": "FTI Consulting's 2026 index found that workforce effectiveness produced the widest performance gap of any value creation lever it tracked."
+              },
+              {
+                "title": "Staffing demand",
+                "text": "The engineering staffing market is forecast to grow 3% in 2026 and another 3% in 2027, driven by energy, infrastructure and industrial modernization. In industrial staffing more broadly, SIA found volumes growing 9–10% year over year from late spring 2026."
+              },
+              {
+                "title": "Training\nas an answer",
+                "text": "Rather than only hiring, manufacturers can invest in training, upskilling and reskilling to help existing staff adapt. That supports COGENIS bundling training with consulting and staffing."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "A clearer\nbrand identity",
+            "text": "COGENIS supports industrial companies through consulting, bespoke engineering, staffing, and training. The refreshed identity preserves the spirit of the original while removing everything unnecessary."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "A refined monogram",
+                "text": "The C becomes a distinctive geometric shape. The golden block, fitted into its opening, captures the essence of the brand: expertise that seamlessly integrates into the client's project."
+              },
+              {
+                "title": "A refined colour palette",
+                "text": "Four core colours, supported by an olive green. Blue conveys trust, while gold represents action."
+              },
+              {
+                "title": "A single typeface",
+                "text": "Sora, used in contrasting weights: 800 for bold statements and 300 for a lighter feel. It echoes the contrast of the logo, with Cogenis in bold and Consulting in light."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Logo",
+            "text": "Le logo existe en trois déclinaisons de fond. Le monogramme seul sert d’icône, d’avatar et de pastille."
+          },
+          {
+            "type": "image",
+            "image": "case/cogenis/298-12157",
+            "alt": "Cogenis — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "image",
+            "image": "case/cogenis/298-12194",
+            "alt": "Cogenis — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Website"
+          },
+          {
+            "type": "image",
+            "image": "case/cogenis/298-12284",
+            "alt": "Cogenis — design visual",
+            "size": "wide"
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Social Media\ntemplates"
+          },
+          {
+            "type": "gallery",
+            "columns": 3,
+            "items": [
+              {
+                "image": "case/cogenis/298-12290",
+                "alt": "Cogenis — design visual"
+              },
+              {
+                "image": "case/cogenis/298-12291",
+                "alt": "Cogenis — design visual"
+              },
+              {
+                "image": "case/cogenis/298-12292",
+                "alt": "Cogenis — design visual"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "label": "",
+            "title": "Full\nbrand book"
+          },
+          {
+            "type": "image",
+            "image": "case/cogenis/299-12399",
+            "alt": "View BrandBook",
+            "size": "natural"
+          }
+        ]
+      }
+    }
   ]
 }

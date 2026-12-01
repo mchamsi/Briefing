@@ -116,6 +116,411 @@
     ],
     "alpha": false
   },
+  "case/cogenis/297-12020": {
+    "slug": "case--cogenis--297-12020.66ceb6a6",
+    "width": 2880,
+    "height": 1623,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2880
+    ],
+    "alpha": false
+  },
+  "case/cogenis/298-12284": {
+    "slug": "case--cogenis--298-12284.25046891",
+    "width": 1240,
+    "height": 4096,
+    "widths": [
+      480,
+      800,
+      1200,
+      1240
+    ],
+    "alpha": false
+  },
+  "case/cogenis/298-12290": {
+    "slug": "case--cogenis--298-12290.9372cb0b",
+    "width": 1080,
+    "height": 1077,
+    "widths": [
+      480,
+      800,
+      1080
+    ],
+    "alpha": false
+  },
+  "case/cogenis/298-12291": {
+    "slug": "case--cogenis--298-12291.163439c5",
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1080
+    ],
+    "alpha": false
+  },
+  "case/cogenis/298-12292": {
+    "slug": "case--cogenis--298-12292.4864db87",
+    "width": 1077,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1077
+    ],
+    "alpha": false
+  },
+  "case/cube/314-68": {
+    "slug": "case--cube--314-68.962e8b23",
+    "width": 1182,
+    "height": 664,
+    "widths": [
+      480,
+      800,
+      1182
+    ],
+    "alpha": false
+  },
+  "case/cube/314-69": {
+    "slug": "case--cube--314-69.a594d20c",
+    "width": 1157,
+    "height": 702,
+    "widths": [
+      480,
+      800,
+      1157
+    ],
+    "alpha": false
+  },
+  "case/effia/113-548": {
+    "slug": "case--effia--113-548.a14bf7c1",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1920
+    ],
+    "alpha": false
+  },
+  "case/effia/113-603": {
+    "slug": "case--effia--113-603.b84329f0",
+    "width": 2131,
+    "height": 1291,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2131
+    ],
+    "alpha": false
+  },
+  "case/effia-match/126-2004": {
+    "slug": "case--effia-match--126-2004.089ca7dc",
+    "width": 2880,
+    "height": 2135,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2880
+    ],
+    "alpha": false
+  },
+  "case/effia-match/139-218": {
+    "slug": "case--effia-match--139-218.7f51a000",
+    "width": 1779,
+    "height": 1219,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1779
+    ],
+    "alpha": false
+  },
+  "case/effia-match/139-230": {
+    "slug": "case--effia-match--139-230.02da0264",
+    "width": 1920,
+    "height": 1411,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1920
+    ],
+    "alpha": false
+  },
+  "case/effia-match/139-234": {
+    "slug": "case--effia-match--139-234.95f7fa0c",
+    "width": 1920,
+    "height": 1517,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1920
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3014": {
+    "slug": "case--effia-match--261-3014.fe089649",
+    "width": 640,
+    "height": 1292,
+    "widths": [
+      480,
+      640
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3015": {
+    "slug": "case--effia-match--261-3015.a09acc69",
+    "width": 642,
+    "height": 1294,
+    "widths": [
+      480,
+      642
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3016": {
+    "slug": "case--effia-match--261-3016.b9408d15",
+    "width": 642,
+    "height": 1294,
+    "widths": [
+      480,
+      642
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3017": {
+    "slug": "case--effia-match--261-3017.6d4aaf35",
+    "width": 642,
+    "height": 1292,
+    "widths": [
+      480,
+      642
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3018": {
+    "slug": "case--effia-match--261-3018.189f6555",
+    "width": 642,
+    "height": 1290,
+    "widths": [
+      480,
+      642
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3019": {
+    "slug": "case--effia-match--261-3019.9c678d86",
+    "width": 640,
+    "height": 1292,
+    "widths": [
+      480,
+      640
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3020": {
+    "slug": "case--effia-match--261-3020.329cf846",
+    "width": 646,
+    "height": 1300,
+    "widths": [
+      480,
+      646
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3021": {
+    "slug": "case--effia-match--261-3021.ac726980",
+    "width": 640,
+    "height": 1294,
+    "widths": [
+      480,
+      640
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3023": {
+    "slug": "case--effia-match--261-3023.5ba8041a",
+    "width": 642,
+    "height": 1294,
+    "widths": [
+      480,
+      642
+    ],
+    "alpha": false
+  },
+  "case/effia-match/261-3025": {
+    "slug": "case--effia-match--261-3025.77305068",
+    "width": 640,
+    "height": 1294,
+    "widths": [
+      480,
+      640
+    ],
+    "alpha": false
+  },
+  "case/forever-connected/297-9089": {
+    "slug": "case--forever-connected--297-9089.668aa2a5",
+    "width": 1024,
+    "height": 602,
+    "widths": [
+      480,
+      800,
+      1024
+    ],
+    "alpha": false
+  },
+  "case/gobi/296-1256": {
+    "slug": "case--gobi--296-1256.a0ec01a8",
+    "width": 1916,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1916
+    ],
+    "alpha": false
+  },
+  "case/gobi/296-2887": {
+    "slug": "case--gobi--296-2887.580a4810",
+    "width": 1415,
+    "height": 4095,
+    "widths": [
+      480,
+      800,
+      1200,
+      1415
+    ],
+    "alpha": false
+  },
+  "case/gobi/296-2890": {
+    "slug": "case--gobi--296-2890.3d247332",
+    "width": 1907,
+    "height": 4096,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1907
+    ],
+    "alpha": false
+  },
+  "case/gobi/296-2892": {
+    "slug": "case--gobi--296-2892.284f04be",
+    "width": 1907,
+    "height": 4096,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      1907
+    ],
+    "alpha": false
+  },
+  "case/gomycity/242-723": {
+    "slug": "case--gomycity--242-723.c3836c7c",
+    "width": 1345,
+    "height": 999,
+    "widths": [
+      480,
+      800,
+      1200,
+      1345
+    ],
+    "alpha": false
+  },
+  "case/matchin/284-3038": {
+    "slug": "case--matchin--284-3038.0f3a2468",
+    "width": 2563,
+    "height": 1423,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2563
+    ],
+    "alpha": false
+  },
+  "case/storycodes/149-3334": {
+    "slug": "case--storycodes--149-3334.fc635371",
+    "width": 2248,
+    "height": 1284,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2248
+    ],
+    "alpha": false
+  },
+  "case/storycodes/160-34": {
+    "slug": "case--storycodes--160-34.1867fef9",
+    "width": 2142,
+    "height": 1284,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2142
+    ],
+    "alpha": false
+  },
+  "case/storycodes/160-35": {
+    "slug": "case--storycodes--160-35.3c74f0cd",
+    "width": 2256,
+    "height": 1284,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2256
+    ],
+    "alpha": false
+  },
+  "case/storycodes/297-4356": {
+    "slug": "case--storycodes--297-4356.0f3a2468",
+    "width": 2563,
+    "height": 1423,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2563
+    ],
+    "alpha": false
+  },
   "portrait": {
     "slug": "portrait.6d4cc8eb",
     "width": 882,

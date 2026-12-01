@@ -1,0 +1,21 @@
+# Cloudflare Pages response headers — https://developers.cloudflare.com/pages/configuration/headers/
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+  # The sha256 hash allows the tiny inline motion script in src/templates/layout.js (see README).
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-2eFnmEY35Gk+vbOomza7WTjWfTX47OBJH/HNuLZBbbo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io mailto:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+
+# Fingerprinted build output and hashed images: cache for a year.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Files you may replace without renaming (CV): short cache.
+/files/*
+  Cache-Control: public, max-age=3600

@@ -12,7 +12,7 @@ export const MOTION_SCRIPT =
 /** Absolute URL helper for SEO tags. */
 const abs = (site, path = '/') => new URL(path, site.url.endsWith('/') ? site.url : `${site.url}/`).href;
 
-function head({ content, title, description, path, image, jsonLd }) {
+function head({ content, title, description, path, image, jsonLd, page }) {
   const { site } = content;
   const pageTitle = title ? `${title} — ${site.name}` : site.title;
   const desc = description || site.description;
@@ -30,6 +30,7 @@ function head({ content, title, description, path, image, jsonLd }) {
 <link rel="preload" href="/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/src/css/main.css">
+${page === 'home' ? '<link rel="preload" href="/assets/svg/hero-name.svg" as="image" fetchpriority="high">' : ''}
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">

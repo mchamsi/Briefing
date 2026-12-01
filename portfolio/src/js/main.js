@@ -35,9 +35,9 @@ function initPageLeave() {
 }
 
 async function main() {
+  initReveal(); // first: content in the initial viewport must not wait for Lenis to load
   const lenis = await initSmoothScroll();
   initNav(lenis);
-  initReveal();
   initCopy();
   initPageLeave();
 

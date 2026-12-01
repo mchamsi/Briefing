@@ -75,6 +75,23 @@ function pagesPlugin() {
         return [];
       }
     },
+    // robots.txt + sitemap.xml from content.json (site.url) after each build.
+    closeBundle() {
+      if (server) return;
+      const content = readContent();
+      const base = content.site.url.replace(/\/$/, '');
+      const paths = Object.keys(routes(content))
+        .filter((f) => f !== '404.html')
+        .map((f) => `/${f.replace(/index\.html$/, '')}`);
+      const today = new Date().toISOString().slice(0, 10);
+      writeFileSync(
+        resolve(ROOT, 'dist/sitemap.xml'),
+        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths
+          .map((p) => `  <url><loc>${base}${p}</loc><lastmod>${today}</lastmod></url>`)
+          .join('\n')}\n</urlset>\n`,
+      );
+      writeFileSync(resolve(ROOT, 'dist/robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
+    },
     transformIndexHtml: {
       order: 'pre',
       async handler(html) {

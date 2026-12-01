@@ -1463,3 +1463,310 @@
     }
   }
 }
+
+/* ------------------------------------------------------------ Case studies
+   Styles follow the Effia case study in Figma (dark UI, accent per project). */
+@media all {
+  .case {
+    --cs-muted: #8b8d94;
+    --cs-text: #f4f5f7;
+    --cs-card: #0c0c0e;
+    --cs-line: #1c1c20;
+    --cs-gap: clamp(3.5rem, 6.25vw, 6.75rem);
+    background: rgb(var(--c-night));
+    color: var(--cs-text);
+    padding: calc(var(--nav-h) + clamp(2rem, 4.05vw, 4.375rem)) var(--gutter) clamp(4rem, 7vw, 7.5rem);
+  }
+  .case__crumbs,
+  .case__body,
+  .case__next {
+    max-width: 1436px;
+    margin-inline: auto;
+  }
+  .case__crumbs {
+    font-size: 1rem;
+    letter-spacing: -0.03em;
+  }
+  .case__crumbs [aria-current] {
+    font-weight: 700;
+  }
+  .case__back {
+    display: inline-flex;
+    gap: 0.75rem;
+    padding-block: 0.5rem;
+  }
+  .case__back:hover {
+    color: var(--accent);
+  }
+  .case__body > * + * {
+    margin-top: var(--cs-gap);
+  }
+  .case__body > .cs-section + *,
+  .case__body > .cs-figure--tile + .cs-figure--tile {
+    margin-top: clamp(1.5rem, 2.3vw, 2.5rem);
+  }
+  .case__body > .cs-figure--tile + .cs-figure--tile {
+    margin-top: 0;
+  }
+  .case__body {
+    margin-top: clamp(2rem, 3.8vw, 4rem);
+  }
+  .cs-label {
+    font-weight: 600;
+    font-size: 0.75rem;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .cs-prose p + p {
+    margin-top: 1em;
+  }
+
+  /* Intro (CONTEXT) */
+  .cs-intro {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+  }
+  .cs-intro__img {
+    width: 100%;
+    border-radius: 0.75rem;
+  }
+  .cs-intro__title {
+    @apply font-display;
+    margin-top: 0.75rem;
+    font-weight: 700;
+    font-size: clamp(2.25rem, 4.2vw, 4.5rem);
+    line-height: 1.02;
+    text-transform: uppercase;
+  }
+  .cs-intro__subtitle {
+    display: block;
+    margin-top: 0.75rem;
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    font-size: clamp(1.25rem, 1.74vw, 1.875rem);
+    line-height: 1.2;
+    text-transform: none;
+    color: var(--cs-text);
+  }
+  .cs-intro .cs-prose {
+    max-width: 57rem;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgb(var(--c-white) / 0.86);
+  }
+  .cs-intro .cs-label {
+    color: #a39a86; /* Figma #756E5D, lightened for contrast on black */
+  }
+  @media (min-width: 1024px) {
+    .cs-intro {
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+      gap: clamp(2rem, 4vw, 4.5rem);
+    }
+    .cs-intro__media {
+      margin-left: calc(-1 * var(--gutter));
+    }
+    .cs-intro .cs-prose {
+      text-align: justify;
+    }
+  }
+
+  /* Section heading: number, label, title — side text on the right */
+  .cs-section {
+    display: grid;
+    gap: 1.25rem;
+    align-items: end;
+  }
+  .cs-section__num {
+    font-size: 0.75rem;
+    color: var(--cs-muted);
+  }
+  .cs-section__num + .cs-label {
+    margin-top: 0.3rem;
+  }
+  .cs-section__title {
+    margin-top: 0.875rem;
+    font-weight: 600;
+    font-size: clamp(1.75rem, 2.43vw, 2.625rem);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    white-space: pre-line;
+  }
+  .cs-section__head > :first-child.cs-section__title {
+    margin-top: 0;
+  }
+  .cs-section__text {
+    max-width: 48rem;
+    font-weight: 500;
+    font-size: clamp(1rem, 1.04vw, 1.125rem);
+    line-height: 1.3;
+    color: var(--cs-muted);
+  }
+  @media (min-width: 1024px) {
+    .cs-section {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: 3rem;
+    }
+    .cs-section__text {
+      justify-self: end;
+    }
+  }
+
+  /* Free text */
+  .cs-text {
+    max-width: 57rem;
+    font-size: clamp(1rem, 1.04vw, 1.125rem);
+    line-height: 1.55;
+    color: rgb(var(--c-white) / 0.86);
+    white-space: pre-line;
+  }
+  .cs-text__title {
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+    font-size: 1.375rem;
+    color: var(--cs-text);
+  }
+
+  /* Cards */
+  .cs-cards {
+    display: grid;
+    gap: 1.375rem;
+  }
+  @media (min-width: 640px) {
+    .cs-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1024px) {
+    .cs-cards {
+      grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+    }
+  }
+  .cs-card {
+    padding: 1.3125rem;
+    border: 1px solid var(--cs-line);
+    border-radius: 0.75rem;
+    background: var(--cs-card);
+  }
+  .cs-card__tag {
+    font-weight: 500;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .cs-card__title {
+    margin-top: 0.5rem;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.2;
+    white-space: pre-line;
+  }
+  .cs-card__text {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.43;
+    color: var(--cs-muted);
+    white-space: pre-line;
+  }
+  .cs-card__text p + p {
+    margin-top: 0.5em;
+  }
+
+  /* Figures */
+  .cs-figure {
+    margin-inline: auto;
+  }
+  .cs-figure--natural {
+    max-width: min(100%, var(--w, 100%));
+  }
+  .cs-figure--full {
+    margin-inline: calc(-1 * var(--gutter));
+  }
+  .cs-figure__img {
+    width: 100%;
+  }
+  .cs-figure__caption {
+    margin-top: 0.75rem;
+    font-size: 0.8125rem;
+    color: var(--cs-muted);
+    text-align: center;
+  }
+  .cs-gallery {
+    display: grid;
+    gap: clamp(0.75rem, 1.2vw, 1.25rem);
+  }
+  @media (min-width: 768px) {
+    .cs-gallery {
+      grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+    }
+  }
+  .cs-gallery .cs-figure {
+    margin: 0;
+  }
+  /* Client quote card (Figma: #1A1A1A panel, Roc Grotesk 30/35) */
+  .cs-quote {
+    max-width: 44.25rem;
+    margin-inline: auto;
+    padding: clamp(1.5rem, 2vw, 2rem);
+    border: 1px solid var(--cs-line);
+    border-radius: 0.375rem;
+    background: #141416;
+  }
+  .cs-quote__label {
+    @apply font-display;
+    font-weight: 300;
+    font-size: 0.75rem;
+    color: #a39a86;
+  }
+  .cs-quote blockquote {
+    margin-top: 1rem;
+    font-size: clamp(1.375rem, 1.74vw, 1.875rem);
+    line-height: 1.17;
+    letter-spacing: -0.03em;
+  }
+  .cs-quote__author {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.25rem;
+    font-size: 0.875rem;
+  }
+  .cs-quote__author span {
+    color: var(--cs-muted);
+  }
+  .cs-stats {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  }
+
+  /* Next project */
+  .case__next {
+    margin-top: var(--cs-gap);
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--cs-line);
+  }
+  .case__next-link {
+    @apply font-display;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-top: 0.75rem;
+    font-weight: 700;
+    font-size: clamp(2rem, 4.6vw, 5rem);
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+  .case__next-link span {
+    transition: transform var(--dur-hover) var(--ease-out-expo);
+  }
+  .case__next-link:hover {
+    color: var(--accent);
+  }
+  .case__next-link:hover span {
+    transform: translateX(0.5rem);
+  }
+}

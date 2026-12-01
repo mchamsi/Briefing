@@ -4,10 +4,10 @@ import { esc, rich, cx, map, pic, svg, label } from './util.js';
 /** Hero: outlined lettering exported from Figma, masked line reveal on load. */
 export function hero(h) {
   const tags = [
-    ['branding', 'tag-branding', h.tags[0]],
-    ['web', 'tag-web', h.tags[1]],
-    ['art', 'tag-visual-art', h.tags[2]],
-    ['mobile', 'tag-mobile', h.tags[3]],
+    ['branding', 'tag-branding', h.tags[0], 128, 69],
+    ['web', 'tag-web', h.tags[1], 140, 62],
+    ['art', 'tag-visual-art', h.tags[2], 117, 58],
+    ['mobile', 'tag-mobile', h.tags[3], 128, 66],
   ];
   return `<section class="hero" aria-labelledby="hero-title">
   <div class="hero__art">
@@ -17,7 +17,7 @@ export function hero(h) {
       <span class="hero__line hero__line--sub" aria-hidden="true"><span class="hero__line-inner">${svg('hero-portfolio', { width: 1056, height: 140 })}</span></span>
     </h1>
     <ul class="hero__tags" aria-label="Disciplines">
-      ${map(tags, ([mod, file, text], i) => `<li class="hero__tag hero__tag--${mod}" style="--i:${i}">${svg(file, { alt: text })}</li>`)}
+      ${map(tags, ([mod, file, text, w, h2], i) => `<li class="hero__tag hero__tag--${mod}" style="--i:${i}">${svg(file, { alt: text, width: w, height: h2 })}</li>`)}
     </ul>
   </div>
   <p class="hero__intro">${rich(h.intro)}</p>
@@ -74,7 +74,7 @@ const emojiSplit = (text) => {
 
 function pack(p, labels) {
   return `<article class="${cx('pack', `pack--${p.color}`, p.featured && 'pack--featured')}" data-reveal>
-    ${p.featured ? `<p class="popular-badge" aria-label="${esc(labels.popular)}"><span aria-hidden="true">${esc(labels.popular.replace(/\s*\S+$/, ''))} <span class="popular-badge__sel">${esc(labels.popular.split(' ').pop())}</span></span><span class="popular-badge__x" aria-hidden="true"></span></p>` : ''}
+    ${p.featured ? `<p class="popular-badge"><span class="sr-only">${esc(labels.popular)}</span><span aria-hidden="true">${esc(labels.popular.replace(/\s*\S+$/, ''))} <span class="popular-badge__sel">${esc(labels.popular.split(' ').pop())}</span></span><span class="popular-badge__x" aria-hidden="true"></span></p>` : ''}
     <p class="pack__badge">${esc(p.badge)}</p>
     <h3 class="pack__title">${rich(p.title)}</h3>
     <p class="pack__subtitle">${esc(p.subtitle)}</p>
