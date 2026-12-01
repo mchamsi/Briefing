@@ -1,0 +1,39 @@
+/*
+ * Design tokens extracted from the Figma file (Portfolio, 1728px desktop frames).
+ * Colors are stored as space-separated RGB channels so Tailwind can apply
+ * opacity modifiers (e.g. bg-ink/50).
+ */
+:root {
+  /* Palette */
+  --c-white: 255 255 255;
+  --c-black: 0 0 0;
+  --c-ink: 25 25 25; /* #191919 */
+  --c-coal: 26 26 26; /* #1A1A1A */
+  --c-night: 2 2 2; /* #020202 */
+  --c-graphite: 39 39 39; /* #272727 */
+  --c-cream: 248 240 222; /* #F8F0DE */
+  --c-paper: 252 247 238; /* #FCF7EE */
+  --c-sand: 245 242 234; /* #F5F2EA */
+  --c-field: 251 251 251; /* #FBFBFB */
+  --c-muted: 117 110 93; /* #756E5D */
+  --c-slate: 86 93 106; /* #565D6A */
+  --c-stone: 119 114 109; /* placeholder, darkened from #ABA7A3 for WCAG AA */
+  --c-lime: 218 246 110; /* #DAF66E */
+  --c-violet: 84 86 209; /* #5456D1 */
+  --c-pink: 240 185 217; /* #F0B9D9 */
+  --c-salmon: 246 184 174; /* #F6B8AE */
+  --c-select: 0 122 255; /* #007AFF */
+  --c-danger: 190 32 32;
+  --c-success: 30 120 60;
+
+  /* Layout (values match Figma at 1728px and shrink fluidly) */
+  --gutter: clamp(1rem, 8.449vw, 9.125rem); /* 146px */
+  --gutter-md: clamp(1rem, 7.06vw, 7.625rem); /* 122px */
+  --gutter-sm: clamp(1rem, 4.572vw, 4.9375rem); /* 79px */
+  --nav-h: 4.625rem; /* 74px */
+  --r-panel: clamp(1.5rem, 2.778vw, 3rem); /* 48px */
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-hover: 350ms;
+}

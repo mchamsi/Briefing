@@ -1,0 +1,144 @@
+{
+  "avatar-firas": {
+    "slug": "avatar-firas.505f4f7b",
+    "width": 132,
+    "height": 132,
+    "widths": [
+      132
+    ],
+    "alpha": true
+  },
+  "avatar-lotfi": {
+    "slug": "avatar-lotfi.9838cac6",
+    "width": 132,
+    "height": 132,
+    "widths": [
+      132
+    ],
+    "alpha": true
+  },
+  "card-cogenis": {
+    "slug": "card-cogenis.b7ceedbd",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-cube": {
+    "slug": "card-cube.1f7e5610",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-effia-match": {
+    "slug": "card-effia-match.1204ea8c",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-effia": {
+    "slug": "card-effia.a2e35a06",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-forever-connected": {
+    "slug": "card-forever-connected.f665f62b",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-gobi": {
+    "slug": "card-gobi.39293844",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-gomycity": {
+    "slug": "card-gomycity.ac64abf1",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-matchin": {
+    "slug": "card-matchin.4c310a42",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "card-storycodes": {
+    "slug": "card-storycodes.f7060ac3",
+    "width": 946,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      946
+    ],
+    "alpha": false
+  },
+  "portrait": {
+    "slug": "portrait.6d4cc8eb",
+    "width": 882,
+    "height": 1048,
+    "widths": [
+      480,
+      800,
+      882
+    ],
+    "alpha": false
+  },
+  "project-fan": {
+    "slug": "project-fan.e80f50e3",
+    "width": 2428,
+    "height": 1252,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2000,
+      2428
+    ],
+    "alpha": true
+  }
+}

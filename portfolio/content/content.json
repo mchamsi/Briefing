@@ -1,0 +1,153 @@
+{
+  "site": {
+    "name": "Mayssa Braham",
+    "role": "Multidisciplinary Product Designer",
+    "title": "Mayssa Braham — Product & UX/UI Designer Portfolio",
+    "description": "Mayssa Braham designs thoughtful digital experiences for products, systems and the people who use them. 5 years across B2B and B2C: ERP, SaaS, mobile apps and brand identity.",
+    "url": "https://portfolio.pages.dev",
+    "ogImage": "/assets/og-image.jpg",
+    "locale": "en",
+    "themeColor": "#191919"
+  },
+  "contact": {
+    "email": "brahammayssa44@gmail.com",
+    "phone": { "label": "00216 51735622", "href": "tel:+21651735622" },
+    "whatsapp": { "label": "00216 56581411", "href": "https://wa.me/21656581411" },
+    "location": "Chott Mariem, Sousse, Tunisia",
+    "linkedin": { "label": "Mayssa Braham", "href": "https://www.linkedin.com/in/your-profile/" },
+    "cv": { "label": "Download CV (PDF)", "href": "/assets/cv/mayssa-braham-cv.pdf" },
+    "bookingUrl": "mailto:brahammayssa44@gmail.com?subject=Discovery%20call%20request",
+    "formspreeId": ""
+  },
+  "nav": [
+    { "id": "about", "label": "About", "href": "/#about" },
+    { "id": "work", "label": "Work", "href": "/work/" },
+    { "id": "pricing", "label": "Pricing", "href": "/pricing/" },
+    { "id": "contact", "label": "Contact", "href": "/contact/" }
+  ],
+  "home": {
+    "hero": {
+      "name": "Mayssa Braham",
+      "subtitle": "Portfolio",
+      "tags": ["Branding", "Web & SaaS Design", "Visual Art", "Mobile App Design"],
+      "intro": "I design thoughtful digital experiences for **products, systems**, and **the people who use them**.\nWith 5 years of experience across B2B and B2C environments,\nI work at the intersection of product design, visual storytelling, and creative technology."
+    },
+    "about": {
+      "label": "About me",
+      "title": "Hi, I’m Mayssa,",
+      "paragraphs": [
+        "I am a Multidisciplinary Designer who works at the intersection of product strategy, digital interfaces, and emerging technology.",
+        "I'm drawn to the problems most people never think about until they break: ERP systems, internal tools, the invisible infrastructure that makes a business actually run.",
+        "Over four years, I've collaborated with product owners, engineers, and QA teams across diverse industries, translating complex business needs and technical challenges into clear, intuitive, and usable experiences.",
+        "I hold a Master's in Design & Sustainable Development and a Bachelor's in Product Design from ISBAS; a background that shows up in how I work.",
+        "",
+        "I care as much about long-term impact as I do about pixel-level details."
+      ],
+      "skillsLabel": "Skills",
+      "skills": "Proficient in: Figma (Auto Layout & Components), Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Blender, 3ds Max, TouchDesigner, Jitter, User Research, Journey Mapping, User Flows, Usability Testing, Information Architecture, Responsive Web & Mobile UI, WCAG Accessibility, Interactive Prototyping, Agile Frameworks, Jira (Backlog Sync & UX Tickets), Cross-Functional alignment, and creative problem solving.",
+      "photo": { "image": "portrait", "alt": "Black and white portrait of Mayssa Braham smiling" },
+      "quote": "Design isn’t just how it looks — it’s how the value comes through"
+    },
+    "projects": {
+      "label": "Latest projects",
+      "highlight": "Selection",
+      "title": "of projects",
+      "cta": { "label": "See all projects", "href": "/work/" },
+      "image": "project-fan",
+      "alt": "A fanned stack of project covers: Effia, Effia Match, GoMyCity, Cube, Storycodes, Match’in, Gobi, Forever Connected and Cogenis"
+    },
+    "process": {
+      "label": "How does it work?",
+      "title": "Simple\nto understand. Easy\nto navigate.",
+      "quote": "The best processes are the simplest.",
+      "steps": [
+        { "label": "Framing", "title": "First, let’s talk.", "text": "A discovery call to get to know you, your project, and what you’re looking for. From there, I’ll send over the quote and a creative brief so we can start on the same page." },
+        { "label": "Kickoff", "title": "Let’s get things moving.", "text": "Once the deposit is settled, we’ll have a kickoff call to go through the brief together, answer any questions, and make sure we’re on the same page before we start creating." },
+        { "label": "Creative Direction", "title": "Let’s find the right direction.", "text": "I’ll share two moodboards via Loom to explore different visual directions. You choose the one that feels right, and we refine it together if needed." },
+        { "label": "Design", "title": "Now, let’s bring it to life.", "text": "I’ll create a creative board to bring the visual direction into context: mood, colors, typography, applications, and the overall feel." },
+        { "label": "Validation", "title": "Let’s get everything aligned.", "text": "I’ll present the creative board and gather your feedback. We’ll refine it together until the direction feels right and fully aligned." },
+        { "label": "Creation", "title": "Let’s build it out.", "text": "I’ll create your brandboard, brandbook, or website mockups, depending on what your project needs." },
+        { "label": "Iterations & Feedback", "title": "Let’s refine it together.", "text": "I’ll present the work, you share your feedback, and we’ll fine-tune it together until everything feels right." },
+        { "label": "Delivery", "title": "Everything you need.", "text": "All assets exported, a complete brand identity folder or the source files, along with a simple guide to help you take it from there." }
+      ]
+    },
+    "testimonials": {
+      "label": "Testimonials",
+      "count": "+10 clients",
+      "highlight": "Accompanied",
+      "items": [
+        { "quote": "Mayssa is a highly empathetic and impactful product thinker. She always pushes for what’s best for the user, and her designs are highly effective.", "name": "Lotfi Ammar", "role": "Project Manager", "avatar": "avatar-lotfi" },
+        { "quote": "I highly recommend Mayssa for UX/UI design. She consistently demonstrates a strong ability to create intuitive, visually appealing, user-centered designs. She’s not only a talented designer, but also a great collaborator, always eager to contribute to the team’s success.", "name": "Firas Bguiga", "role": "DevOps", "avatar": "avatar-firas" }
+      ]
+    }
+  },
+  "pricing": {
+    "title": "What we can\nBuild Together",
+    "intro": "Every project is unique.\nI create tailored solutions\ndesigned around your needs and your goals",
+    "popularLabel": "The most popular",
+    "includesLabel": "Includes",
+    "idealLabel": "Ideal for",
+    "packs": [
+      {
+        "badge": "Origin Pack", "color": "lime", "title": "The essentials\nto get started", "subtitle": "Mini Brand Identity",
+        "includes": ["✅ Brand board", "✅ Logo + variations", "✅ Color palette + usage guidelines", "✅ Typography + usage guidelines", "✅ 3 communication materials of your choice"],
+        "ideal": "You’re ready to get started and want a solid, professional foundation without going further for now.",
+        "price": "Starting at €1,400"
+      },
+      {
+        "badge": "Flow Pack", "color": "violet", "featured": true, "title": "A complete brand\ndesigned to stand\nout and last", "subtitle": "Mini Brand Identity + Website",
+        "includes": ["✅ Everything in the ORIGIN Pack", "🤩 Custom-designed website or landing page", "🤩 Website built and integrated in Framer", "🤩 Optimized UX + responsive design", "🤩 Animations + micro-interactions"],
+        "ideal": "You want to get everything sorted in one go — your brand identity and website, thoughtfully designed to work together.",
+        "price": "Starting at €4,000"
+      },
+      {
+        "badge": "Spiral Pack", "color": "pink", "title": "A complete\nvisual system", "subtitle": "Complete Brand Identity",
+        "includes": ["✅ Everything in the ORIGIN Pack", "🤩 Custom-designed website or landing page", "✅ Color palette + usage guidelines", "✅ Typography + usage guidelines", "✅ 3 communication materials of your choice"],
+        "ideal": "You’re ready to get started and want a solid, professional foundation without going further for now.",
+        "price": "Starting at €2,800"
+      }
+    ],
+    "cta": { "label": "Let’s talk about your project", "href": "/contact/", "note": "Free call · 30 min · Google Meet" }
+  },
+  "contactPage": {
+    "titleTop": "Let's talk",
+    "titleHighlight": "about your project?",
+    "intro": "Have a question, a project that's still taking shape, or an idea for collaboration? Drop me a few lines and I'll get back to you within 48 hours.",
+    "bookLabel": "Book a discovery call",
+    "fields": {
+      "name": { "label": "Full name", "placeholder": "Full name" },
+      "email": { "label": "Email", "placeholder": "your@email.com" },
+      "project": { "label": "Your project", "options": ["Visual Identity", "Visual Identity + website", "Website"] },
+      "message": { "label": "Message", "placeholder": "Tell me about your project, your brand, your timeline..." }
+    },
+    "submitLabel": "Send",
+    "sendingLabel": "Sending…",
+    "successMessage": "Thank you! Your message has been sent — I’ll get back to you within 48 hours.",
+    "errorMessage": "Something went wrong. Please try again, or email me directly at brahammayssa44@gmail.com."
+  },
+  "work": {
+    "title": "Projects",
+    "subtitle": "Selection of projects"
+  },
+  "footer": {
+    "title": "Contact",
+    "copyLabel": "Copy email",
+    "copiedLabel": "Email copied"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you’re looking for doesn’t exist or has moved.",
+    "cta": { "label": "Back to home", "href": "/" }
+  },
+  "projects": [
+    { "slug": "effia-match", "name": "Effia Match", "card": "card-effia-match", "summary": "Carpooling app for EFFIA" },
+    { "slug": "effia", "name": "Effia", "card": "card-effia", "summary": "Predictive Parking Management System" },
+    { "slug": "gomycity", "name": "GoMyCity", "card": "card-gomycity", "summary": "Urban mobility app" },
+    { "slug": "cube", "name": "Cube", "card": "card-cube", "summary": "All-in-one SaaS for accounting firms" },
+    { "slug": "storycodes", "name": "Storycodes.io", "card": "card-storycodes", "summary": "Storycodes platform" },
+    { "slug": "matchin", "name": "Match’in", "card": "card-matchin", "summary": "Sports matchmaking app" },
+    { "slug": "gobi", "name": "Gobi", "card": "card-gobi", "summary": "PHP project" },
+    { "slug": "forever-connected", "name": "Forever Connected", "card": "card-forever-connected", "summary": "Memorial QR plaques" },
+    { "slug": "cogenis", "name": "Cogenis Consulting", "card": "card-cogenis", "summary": "Consulting firm website" }
+  ]
+}
